@@ -7,28 +7,38 @@
     <meta name="description" content="Portfolio de Nils Hamitouche, étudiant en BTS SIO option SISR.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Serif:wght@500;600&display=swap">
+    <link rel="stylesheet" href="css/style.css?v=3">
 </head>
 <body>
+<div class="shell">
 
-    <nav class="navbar" aria-label="Navigation principale">
-        <a class="logo" href="index.html">Nils Hamitouche <span>BTS SIO SISR</span></a>
-        <button class="menu-hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
-            <span></span><span></span><span></span>
-        </button>
-        <ul class="nav-links" id="nav-links">
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="profil.html">Profil</a></li>
-            <li><a href="bts_sio.html">BTS SIO</a></li>
-            <li><a href="entreprise.html">Entreprise</a></li>
-            <li><a href="certif.html">Certifications</a></li>
-            <li><a href="epreuve_E5.html">E5</a></li>
-            <li><a href="epreuve_E6.html" class="active" aria-current="page">E6</a></li>
-            <li><a href="contact.html">Contact</a></li>
-        </ul>
-    </nav>
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">NH</span>
+                <span class="brand-text"><strong>Nils Hamitouche</strong><span>BTS SIO option SISR</span></span>
+            </a>
+            <button class="menu-toggle" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav aria-label="Navigation principale">
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="bts_sio.html">BTS SIO</a></li>
+                <li><a href="entreprise.html">Entreprise</a></li>
+                <li><a href="certif.html">Certifications</a></li>
+                <li><a href="epreuve_E5.html">Épreuve E5</a></li>
+                <li><a href="epreuve_E6.html" class="active" aria-current="page">Épreuve E6</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <p class="sidebar-foot">Session 2025-2027<br><a href="mailto:nils.hamitouche@gmail.com">nils.hamitouche@gmail.com</a></p>
+    </aside>
 
+    <div class="content">
     <main class="page">
         <header class="page-header">
             <h1>Épreuve E6</h1>
@@ -94,7 +104,7 @@
 
         <section>
             <h2>Compétences évaluées</h2>
-            <p class="lead" style="margin-bottom: 28px;">
+            <p class="lead spaced">
                 L'épreuve E6 évalue les compétences du bloc « Administration des systèmes et des réseaux » du référentiel SISR.
             </p>
             <div class="columns">
@@ -127,18 +137,20 @@
 
         <section>
             <h2>Accéder à mes projets E6</h2>
-            <p class="lead muted" style="margin-bottom: 20px;">L'ensemble de mes projets d'infrastructure réalisés dans le cadre de l'épreuve E6.</p>
+            <p class="lead muted spaced">L'ensemble de mes projets d'infrastructure réalisés dans le cadre de l'épreuve E6.</p>
             <ul class="doc-list">
                 <li><a href="E6/fiches_epreuves_pratiques_E6.html"><span class="doc-ref">Projets</span><span class="doc-title">Mes projets E6</span><span class="doc-type">Page</span><span class="doc-desc">Fiches descriptives des situations professionnelles.</span></a></li>
             </ul>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <span>Nils Hamitouche, BTS SIO option SISR, session 2025-2027</span>
-        <a href="mailto:nils.hamitouche@gmail.com">nils.hamitouche@gmail.com</a>
-    </footer>
+        <footer class="site-footer">
+            <span>Nils Hamitouche, BTS SIO option SISR</span>
+            <a href="contact.html">Me contacter</a>
+        </footer>
+    </div>
 
-    <script src="js/script.js"></script>
+</div>
+<script src="js/script.js?v=3"></script>
 </body>
 </html>

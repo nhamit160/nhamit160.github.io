@@ -14,16 +14,20 @@ function initMenu() {
     const links = document.getElementById('nav-links');
     if (!button || !links) return;
 
+    // Sur mobile, c'est le bloc <nav> entier qui s'affiche ou se masque
+    const panel = links.closest('nav') || links;
+
     const setOpen = (open) => {
         button.classList.toggle('active', open);
         links.classList.toggle('open', open);
+        panel.classList.toggle('open', open);
         button.setAttribute('aria-expanded', String(open));
         button.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
     };
 
-    button.addEventListener('click', () => setOpen(!links.classList.contains('open')));
+    button.addEventListener('click', () => setOpen(!panel.classList.contains('open')));
     document.addEventListener('click', (e) => {
-        if (!button.contains(e.target) && !links.contains(e.target)) setOpen(false);
+        if (!button.contains(e.target) && !panel.contains(e.target)) setOpen(false);
     });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
 }
