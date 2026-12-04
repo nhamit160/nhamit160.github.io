@@ -5,6 +5,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     initMenu();
     initContactForm();
+    initNetwork();
     if (document.getElementById('feed-container')) loadFeed();
 });
 
@@ -30,6 +31,112 @@ function initMenu() {
         if (!button.contains(e.target) && !panel.contains(e.target)) setOpen(false);
     });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+}
+
+// --- BILLES INTERCONNECTÉES (BARRE LATÉRALE) -----------------------------
+// Reprise de l'animation d'origine, adaptée à la barre latérale :
+// des nœuds dérivent lentement et se relient quand ils sont proches,
+// comme les équipements d'un réseau. La souris les repousse.
+function initNetwork() {
+    const canvas = document.getElementById('sidebar-net');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const LINK_DISTANCE = 95;           // distance max (px) pour relier deux billes
+    const COLORS = ['232, 168, 60', '79, 193, 180'];  // ambre, turquoise
+    const mouse = { x: null, y: null, radius: 110 };
+    let particles = [];
+    let width = 0, height = 0, frame = null;
+
+    function resize() {
+        const rect = canvas.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;   // barre masquée (mobile)
+        const dpr = window.devicePixelRatio || 1;   // net sur les écrans Retina
+        width = rect.width; height = rect.height;
+        canvas.width = width * dpr; canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        // nombre de billes proportionnel à la surface, plafonné
+        const count = Math.min(70, Math.round((width * height) / 6500));
+        particles = Array.from({ length: count }, () => ({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            vx: (Math.random() - 0.5) * 0.5,
+            vy: (Math.random() - 0.5) * 0.5,
+            r: Math.random() * 1.6 + 1,
+            c: COLORS[Math.random() < 0.35 ? 0 : 1],
+        }));
+        if (reduceMotion) draw();
+    }
+
+    function draw() {
+        ctx.clearRect(0, 0, width, height);
+        // liaisons
+        for (let a = 0; a < particles.length; a++) {
+            for (let b = a + 1; b < particles.length; b++) {
+                const dx = particles[a].x - particles[b].x;
+                const dy = particles[a].y - particles[b].y;
+                const d = Math.hypot(dx, dy);
+                if (d < LINK_DISTANCE) {
+                    ctx.strokeStyle = `rgba(79, 193, 180, ${(1 - d / LINK_DISTANCE) * 0.28})`;
+                    ctx.lineWidth = 1;
+                    ctx.beginPath();
+                    ctx.moveTo(particles[a].x, particles[a].y);
+                    ctx.lineTo(particles[b].x, particles[b].y);
+                    ctx.stroke();
+                }
+            }
+        }
+        // billes
+        particles.forEach((p) => {
+            ctx.fillStyle = `rgba(${p.c}, 0.75)`;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+            ctx.fill();
+        });
+    }
+
+    function update() {
+        particles.forEach((p) => {
+            if (mouse.x !== null) {
+                const dx = p.x - mouse.x, dy = p.y - mouse.y;
+                const d = Math.hypot(dx, dy);
+                if (d < mouse.radius && d > 1) {
+                    const force = (mouse.radius - d) / mouse.radius;
+                    p.x += (dx / d) * force * 3;
+                    p.y += (dy / d) * force * 3;
+                }
+            }
+            p.x += p.vx; p.y += p.vy;
+            if (p.x < 0) p.x = width; else if (p.x > width) p.x = 0;
+            if (p.y < 0) p.y = height; else if (p.y > height) p.y = 0;
+        });
+    }
+
+    function loop() {
+        update();
+        draw();
+        frame = requestAnimationFrame(loop);
+    }
+
+    const sidebar = canvas.parentElement;
+    sidebar.addEventListener('mousemove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+    });
+    sidebar.addEventListener('mouseleave', () => { mouse.x = null; mouse.y = null; });
+    window.addEventListener('resize', resize);
+
+    // Pas de calcul quand l'onglet est en arrière-plan (économie de batterie)
+    document.addEventListener('visibilitychange', () => {
+        if (reduceMotion) return;
+        if (document.hidden) { cancelAnimationFrame(frame); frame = null; }
+        else if (!frame) loop();
+    });
+
+    resize();
+    if (!reduceMotion) loop();
 }
 
 // --- FORMULAIRE DE CONTACT -----------------------------------------------

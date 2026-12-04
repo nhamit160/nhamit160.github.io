@@ -1,37 +1,44 @@
 /* ==========================================================================
    Portfolio Nils Hamitouche — BTS SIO SISR
    --------------------------------------------------------------------------
-   Mise en page « dossier » : une barre latérale sombre (bleu-vert profond) qui
-   porte l'identité et la navigation, une zone de lecture claire à droite.
-   Couleurs : bleu-vert pour la structure, ambre pour les repères (page
-   active, puces, numéros). Titres en IBM Plex Serif, texte en IBM Plex Sans :
-   deux variantes d'une même famille, donc cohérentes entre elles.
+   Mise en page « dossier » : une barre latérale turquoise profond, présente
+   sur toutes les pages, qui porte l'identité, la navigation et une animation
+   de nœuds reliés entre eux (clin d'œil au réseau). Zone de lecture en tons
+   beiges, blocs blancs, repères ambrés.
+   Polices : Red Hat Display (titres) et Red Hat Text (texte), dessinées pour
+   Red Hat, l'éditeur Linux de référence : un lien direct avec le monde
+   systèmes et réseaux, plus chaleureuses qu'une police technique classique.
    Toutes les couleurs sont dans :root, à modifier à un seul endroit.
    ========================================================================== */
 
 :root {
     /* Barre latérale */
-    --side-bg: #15363b;
-    --side-bg-hover: #1d454b;
-    --side-text: #e8efec;
-    --side-muted: #9fb6b1;
+    --side-bg: #143c40;
+    --side-bg-hover: #1d4c50;
+    --side-text: #f1ece2;
+    --side-muted: #a9c2bd;
 
-    /* Zone de lecture */
-    --bg: #f5f5f1;
-    --surface: #ffffff;
-    --ink: #1b2729;
-    --ink-soft: #56635f;
-    --rule: #dfe0d9;
+    /* Beiges de la zone de lecture, du plus clair au plus soutenu */
+    --bg: #f3ede2;           /* fond de page */
+    --beige-soft: #f8f4ec;   /* fonds secondaires (champs, en-têtes de bloc) */
+    --beige: #e9dfcc;        /* bandeaux, numéros de mission */
+    --beige-deep: #d8c9ae;   /* filets appuyés */
+    --surface: #ffffff;      /* blocs blancs */
+    --ink: #22292a;
+    --ink-soft: #5d625b;
+    --rule: #e0d6c4;
 
     /* Accents */
-    --teal: #1e6b66;
-    --teal-dark: #154f4b;
-    --teal-tint: #e6f0ed;
-    --amber: #d08f22;
-    --amber-tint: #fbf1de;
+    --teal: #1a7a73;         /* turquoise : liens, titres de bloc */
+    --teal-dark: #135a55;
+    --teal-tint: #e2efeb;
+    --turquoise-light: #4fc1b4;
+    --amber: #d08f22;        /* ambre : repères */
+    --amber-dark: #8f5d0f;
+    --amber-tint: #f7e7c8;
 
-    --sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-    --serif: 'IBM Plex Serif', Georgia, 'Times New Roman', serif;
+    --sans: 'Red Hat Text', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --display: 'Red Hat Display', 'Red Hat Text', system-ui, sans-serif;
     --measure: 70ch;
     --radius: 8px;
     --side-w: 270px;
@@ -56,20 +63,30 @@ strong { font-weight: 600; }
 :focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 3px; }
 
 /* --- STRUCTURE : BARRE LATÉRALE + CONTENU -------------------------------- */
-.shell { min-height: 100vh; }
+/* Grille à deux colonnes : la barre latérale fait partie de la page (et non
+   un élément « flottant »), elle est donc présente sur toutes les pages. */
+.shell {
+    display: grid;
+    grid-template-columns: var(--side-w) minmax(0, 1fr);
+    min-height: 100vh;
+    /* la colonne reste sombre sur toute la hauteur, même sur une page très longue */
+    background: linear-gradient(to right, var(--side-bg) var(--side-w), var(--bg) var(--side-w));
+}
 
 .sidebar {
-    position: fixed;
-    inset: 0 auto 0 0;
-    width: var(--side-w);
+    position: sticky;
+    top: 0;
+    height: 100vh;
     background: var(--side-bg);
     color: var(--side-text);
     display: flex;
     flex-direction: column;
     padding: 28px 18px 24px;
-    overflow-y: auto;
+    overflow: hidden;
     z-index: 50;
 }
+.sidebar > *:not(.sidebar-net) { position: relative; z-index: 1; }
+.sidebar-net { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 
 .sidebar-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 
@@ -84,7 +101,7 @@ strong { font-weight: 600; }
     border-radius: 10px;
     background: var(--amber);
     color: var(--side-bg);
-    font-family: var(--serif);
+    font-family: var(--display);
     font-weight: 600;
     font-size: 1.05rem;
 }
@@ -106,6 +123,7 @@ strong { font-weight: 600; }
 .nav-links a:hover { color: var(--side-text); background: var(--side-bg-hover); }
 .nav-links a.active { color: #fff; font-weight: 500; background: var(--side-bg-hover); border-left-color: var(--amber); border-radius: 0 6px 6px 0; }
 
+.sidebar nav { overflow-y: auto; }
 .sidebar-foot { margin-top: auto; padding: 24px 8px 0; font-size: 0.85rem; color: var(--side-muted); line-height: 1.6; }
 .sidebar-foot a { color: var(--side-text); word-break: break-all; }
 
@@ -124,17 +142,17 @@ strong { font-weight: 600; }
 .menu-toggle.active span:nth-child(2) { opacity: 0; }
 .menu-toggle.active span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
 
-.content { margin-left: var(--side-w); min-height: 100vh; display: flex; flex-direction: column; }
+.content { min-width: 0; display: flex; flex-direction: column; }
 .page { flex: 1; width: 100%; max-width: 940px; padding: 0 56px 72px; }
 
 /* --- EN-TÊTE DE PAGE ----------------------------------------------------- */
-.page-header { padding: 64px 0 32px; margin-bottom: 44px; border-bottom: 1px solid var(--rule); }
+.page-header { padding: 64px 0 32px; margin-bottom: 44px; border-bottom: 2px solid var(--beige-deep); }
 .breadcrumb { font-size: 0.92rem; margin-bottom: 12px; }
 .breadcrumb a { color: var(--ink-soft); }
 .breadcrumb a::before { content: '‹ '; }
 .page-header h1 {
-    font-family: var(--serif);
-    font-weight: 600;
+    font-family: var(--display);
+    font-weight: 700;
     font-size: clamp(2.1rem, 4.4vw, 3rem);
     line-height: 1.12;
     letter-spacing: -0.01em;
@@ -145,8 +163,8 @@ strong { font-weight: 600; }
 section + section { margin-top: 60px; }
 
 h2 {
-    font-family: var(--serif);
-    font-weight: 600;
+    font-family: var(--display);
+    font-weight: 700;
     font-size: 1.55rem;
     line-height: 1.25;
     color: var(--ink);
@@ -207,7 +225,7 @@ ul.ticks li::before { content: ''; position: absolute; left: 3px; top: 0.62em; w
     display: grid;
     place-items: center;
     margin: -16px 0;
-    background: var(--teal-tint);
+    background: var(--beige);
     color: var(--teal-dark);
     font-weight: 600;
     font-size: 0.92rem;
@@ -220,7 +238,7 @@ ul.ticks li::before { content: ''; position: absolute; left: 3px; top: 0.62em; w
     grid-row: span 2;
     font-size: 0.8rem;
     font-weight: 600;
-    color: #8a5a0f;
+    color: var(--amber-dark);
     background: var(--amber-tint);
     border-radius: 999px;
     padding: 3px 10px;
@@ -255,7 +273,7 @@ details.fold summary::after {
     font-weight: 500;
 }
 details.fold[open] summary::after { content: '−'; }
-details.fold[open] summary { border-bottom: 1px solid var(--rule); }
+details.fold[open] summary { border-bottom: 1px solid var(--rule); background: var(--beige-soft); border-radius: var(--radius) var(--radius) 0 0; }
 details.fold summary:hover { color: var(--teal); }
 details.fold .fold-body { padding: 18px 22px 20px; }
 details.fold .fold-body li { margin: 0 0 10px 20px; max-width: var(--measure); }
@@ -282,7 +300,7 @@ details.fold .fold-body li::marker { color: var(--amber); }
 
 /* --- ACCUEIL ------------------------------------------------------------- */
 .home-intro { padding: 80px 0 52px; display: grid; grid-template-columns: 1.6fr 1fr; gap: 44px; align-items: end; }
-.home-intro h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(2.4rem, 4.6vw, 3.5rem); line-height: 1.08; letter-spacing: -0.015em; }
+.home-intro h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2.4rem, 4.6vw, 3.5rem); line-height: 1.08; letter-spacing: -0.015em; }
 .home-intro .role { margin-top: 18px; font-size: 1.18rem; color: var(--ink-soft); max-width: 38ch; }
 .home-card { background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--amber); border-radius: var(--radius); padding: 20px 22px; font-size: 0.96rem; }
 .home-card dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; }
@@ -302,8 +320,8 @@ details.fold .fold-body li::marker { color: var(--amber); }
     text-decoration: none;
     color: var(--ink);
 }
-.index-list a:hover { border-color: var(--teal); background: var(--teal-tint); }
-.index-list .index-name { font-family: var(--serif); font-weight: 600; font-size: 1.15rem; color: var(--teal-dark); }
+.index-list a:hover { border-color: var(--amber); background: var(--beige-soft); }
+.index-list .index-name { font-family: var(--display); font-weight: 600; font-size: 1.15rem; color: var(--teal-dark); }
 .index-list .index-desc { color: var(--ink-soft); font-size: 0.95rem; }
 
 /* --- CERTIFICATIONS ------------------------------------------------------ */
@@ -323,14 +341,14 @@ details.fold .fold-body li::marker { color: var(--amber); }
 .certif-card img { width: 100%; aspect-ratio: 1; object-fit: contain; }
 .certif-label { font-weight: 600; line-height: 1.35; }
 .certif-card:hover .certif-label { color: var(--teal); }
-.empty-note { padding: 18px 22px; background: var(--surface); border: 1px dashed #c9cbc2; border-radius: var(--radius); color: var(--ink-soft); max-width: 640px; }
+.empty-note { padding: 18px 22px; background: var(--surface); border: 1px dashed var(--beige-deep); border-radius: var(--radius); color: var(--ink-soft); max-width: 640px; }
 
 /* --- VEILLE / FLUX ------------------------------------------------------- */
 .feed-status { font-size: 0.9rem; color: var(--ink-soft); margin-bottom: 12px; }
 .feed { list-style: none; display: grid; gap: 10px; max-width: 840px; }
 .feed-item { padding: 16px 20px; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); }
 .feed-meta { font-size: 0.88rem; color: var(--ink-soft); margin-bottom: 4px; }
-.feed-meta .feed-source { color: #8a5a0f; font-weight: 600; }
+.feed-meta .feed-source { color: var(--amber-dark); font-weight: 600; }
 .feed-title { font-weight: 600; font-size: 1.05rem; line-height: 1.4; color: var(--ink); text-decoration: none; }
 .feed-title:hover { color: var(--teal); text-decoration: underline; }
 .feed-desc { margin-top: 6px; color: var(--ink-soft); font-size: 0.95rem; max-width: var(--measure); }
@@ -348,7 +366,7 @@ details.fold .fold-body li::marker { color: var(--amber); }
     border: 1px solid var(--rule);
     border-radius: var(--radius);
 }
-.contact-list .c-label { grid-row: span 2; font-family: var(--serif); font-weight: 600; font-size: 1.1rem; }
+.contact-list .c-label { grid-row: span 2; font-family: var(--display); font-weight: 600; font-size: 1.1rem; }
 .contact-list a { font-weight: 500; }
 .contact-list .c-desc { grid-column: 2; font-size: 0.94rem; color: var(--ink-soft); }
 
@@ -360,9 +378,9 @@ form.contact-form textarea {
     font: inherit;
     font-size: 1rem;
     padding: 11px 13px;
-    border: 1px solid #c8ccc4;
+    border: 1px solid var(--beige-deep);
     border-radius: 6px;
-    background: var(--bg);
+    background: var(--beige-soft);
     color: var(--ink);
 }
 form.contact-form input:focus,
@@ -375,7 +393,7 @@ form.contact-form .btn { justify-self: start; }
 .site-footer {
     margin: 0 56px;
     max-width: 828px;
-    border-top: 1px solid var(--rule);
+    border-top: 2px solid var(--beige-deep);
     padding: 22px 0 28px;
     font-size: 0.9rem;
     color: var(--ink-soft);
@@ -386,9 +404,19 @@ form.contact-form .btn { justify-self: start; }
 }
 
 /* --- RESPONSIVE ---------------------------------------------------------- */
-/* Sous 960 px, la barre latérale devient une barre en haut avec un menu */
-@media (max-width: 960px) {
-    .sidebar { position: sticky; top: 0; inset: auto; width: auto; padding: 12px 20px; overflow: visible; }
+/* Écrans moyens : barre latérale plus étroite */
+@media (max-width: 1100px) {
+    :root { --side-w: 220px; }
+    .page { padding: 0 36px 64px; }
+    .site-footer { margin: 0 36px; }
+    .home-intro { grid-template-columns: 1fr; gap: 28px; }
+}
+
+/* Sous 720 px (téléphones), la barre latérale devient une barre en haut */
+@media (max-width: 720px) {
+    .shell { display: block; background: var(--bg); }
+    .sidebar { position: sticky; top: 0; height: auto; padding: 12px 20px; overflow: visible; }
+    .sidebar-net { display: none; }
     .brand { padding: 0; }
     .brand-mark { width: 36px; height: 36px; font-size: 0.95rem; }
     .menu-toggle { display: flex; }
@@ -396,10 +424,9 @@ form.contact-form .btn { justify-self: start; }
     .sidebar nav.open { display: block; }
     .nav-links { padding-bottom: 8px; }
     .sidebar-foot { display: none; }
-    .content { margin-left: 0; min-height: 0; }
-    .page { padding: 0 28px 64px; }
-    .site-footer { margin: 0 28px; }
-    .home-intro { grid-template-columns: 1fr; padding-top: 48px; gap: 28px; }
+    .page { padding: 0 24px 60px; }
+    .site-footer { margin: 0 24px; }
+    .home-intro { padding-top: 44px; }
 }
 
 @media (max-width: 600px) {
