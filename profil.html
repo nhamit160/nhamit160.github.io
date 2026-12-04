@@ -3,24 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon BTS SIO - Portfolio</title>
+    <title>Profil — Nils Hamitouche</title>
+    <meta name="description" content="Portfolio de Nils Hamitouche, étudiant en BTS SIO option SISR.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@700;800&display=swap" >
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="sub-page">
+<body>
 
-    <nav class="navbar">
-        <div class="logo">NILS HAMITOUCHE</div>
-        <div class="menu-hamburger" id="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
+    <nav class="navbar" aria-label="Navigation principale">
+        <a class="logo" href="index.html">Nils Hamitouche <span>BTS SIO SISR</span></a>
+        <button class="menu-hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
         <ul class="nav-links" id="nav-links">
             <li><a href="index.html">Accueil</a></li>
-            <li><a href="profil.html" class="active">Profil</a></li>
+            <li><a href="profil.html" class="active" aria-current="page">Profil</a></li>
             <li><a href="bts_sio.html">BTS SIO</a></li>
             <li><a href="entreprise.html">Entreprise</a></li>
             <li><a href="certif.html">Certifications</a></li>
@@ -30,7 +29,19 @@
         </ul>
     </nav>
 
-    <canvas id="canvas-particles"></canvas>
+    <main class="page">
+        <header class="page-header">
+            <h1>Profil</h1>
+            <p>Mon parcours et mes compétences.</p>
+        </header>
+        <p class="empty-note">Cette page est en cours de rédaction.</p>
+    </main>
+
+    <footer class="site-footer">
+        <span>Nils Hamitouche, BTS SIO option SISR, session 2025-2027</span>
+        <a href="mailto:nils.hamitouche@gmail.com">nils.hamitouche@gmail.com</a>
+    </footer>
+
     <script src="js/script.js"></script>
 </body>
 </html>

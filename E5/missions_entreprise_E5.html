@@ -3,424 +3,112 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Missions Entreprise E5 - Portfolio Nils Hamitouche</title>
+    <title>Missions entreprise E5 — Nils Hamitouche</title>
+    <meta name="description" content="Portfolio de Nils Hamitouche, étudiant en BTS SIO option SISR.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
     <link rel="stylesheet" href="../css/style.css">
 </head>
-<body class="sub-page">
+<body>
 
-    <nav class="navbar">
-        <div class="logo">NILS HAMITOUCHE</div>
-        <div class="menu-hamburger" id="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
+    <nav class="navbar" aria-label="Navigation principale">
+        <a class="logo" href="../index.html">Nils Hamitouche <span>BTS SIO SISR</span></a>
+        <button class="menu-hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
         <ul class="nav-links" id="nav-links">
             <li><a href="../index.html">Accueil</a></li>
             <li><a href="../profil.html">Profil</a></li>
             <li><a href="../bts_sio.html">BTS SIO</a></li>
             <li><a href="../entreprise.html">Entreprise</a></li>
             <li><a href="../certif.html">Certifications</a></li>
-            <li><a href="../epreuve_E5.html" class="active">E5</a></li>
+            <li><a href="../epreuve_E5.html" class="active" aria-current="page">E5</a></li>
             <li><a href="../epreuve_E6.html">E6</a></li>
             <li><a href="../contact.html">Contact</a></li>
         </ul>
     </nav>
 
-    <!-- Header de la page -->
-    <header class="sub-header">
-        <h1 class="text-gradient">Missions Entreprise — E5</h1>
-        <p style="color: var(--gray); font-size: 0.95rem; margin-top: 8px; letter-spacing: 2px; text-transform: uppercase; font-family: 'Montserrat', sans-serif;">BTS SIO — Option SISR</p>
-    </header>
+    <main class="page">
+        <header class="page-header">
+            <p class="breadcrumb"><a href="../epreuve_E5.html">Épreuve E5</a></p>
+            <h1>Missions en entreprise</h1>
+            <p>Épreuve E5, BTS SIO option SISR</p>
+        </header>
 
-    <!-- Contenu principal -->
-    <div class="content-container">
-
-        <!-- Intro Missions E5 -->
         <section>
-            <h2 class="section-title">Missions Professionnelles en Entreprise</h2>
-            <p class="section-intro">
-                Les missions en entreprise correspondent aux travaux réalisés en stage ou en alternance dans le cadre de l'épreuve E5. 
-                Elles illustrent les compétences techniques acquises en conditions réelles : 
-                déploiement d'infrastructures, administration de serveurs, configuration réseau, 
-                mise en place de solutions de sécurité, ou encore gestion des utilisateurs.
-            </p>
-        </section>
-
-        <!-- Deux cards de détail -->
-        <div class="design-grid" style="margin-top: 40px;">
-
-            <!-- Card Documentation -->
-            <div class="design-card">
-                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                    <div style="
-                        width: 40px; height: 40px; border-radius: 10px;
-                        background: rgba(0, 212, 255, 0.1);
-                        border: 1px solid rgba(0, 212, 255, 0.3);
-                        display: flex; align-items: center; justify-content: center;
-                        font-size: 1.2rem; flex-shrink: 0;">
-                        📋
-                    </div>
-                    <h3 class="design-card-title" style="margin-bottom: 0;">Documentation des Situations</h3>
-                </div>
-                <p class="design-card-text">
-                    Chaque mission est documentée sous forme de fiche de situation professionnelle, 
-                    présentant le contexte de l'entreprise, les besoins identifiés, les objectifs fixés, 
-                    les contraintes techniques et organisationnelles à respecter.
-                </p>
-                <p class="design-card-text" style="margin-top: 12px;">
-                    La documentation permet de retracer le cheminement technique et les décisions prises 
-                    tout au long de la réalisation de la mission.
-                </p>
-            </div>
-
-            <!-- Card Réalisations Techniques -->
-            <div class="design-card">
-                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                    <div style="
-                        width: 40px; height: 40px; border-radius: 10px;
-                        background: rgba(0, 212, 255, 0.1);
-                        border: 1px solid rgba(0, 212, 255, 0.3);
-                        display: flex; align-items: center; justify-content: center;
-                        font-size: 1.2rem; flex-shrink: 0;">
-                        ⚙️
-                    </div>
-                    <h3 class="design-card-title" style="margin-bottom: 0;">Réalisations Techniques</h3>
-                </div>
-                <p class="design-card-text">
-                    Les actions menées comprennent l'installation et la configuration de serveurs, 
-                    le déploiement d'infrastructures réseau, la mise en place de solutions de virtualisation, 
-                    la sécurisation des systèmes, et l'automatisation de tâches d'administration.
-                </p>
-                <p class="design-card-text" style="margin-top: 12px;">
-                    Chaque mission se conclut par une présentation des résultats obtenus, 
-                    une analyse critique et les perspectives d'amélioration envisagées.
-                </p>
-            </div>
-        </div>
-
-        <!-- Séparateur avec info complémentaire -->
-        <div class="flux-info-box" style="margin-top: 40px;">
-            <h3>Présentation des missions lors de l'oral E5</h3>
-            <ul>
-                <li>Durée de présentation : <strong style="color: var(--primary);">10 minutes</strong></li>
-                <li>Échange avec le jury : <strong style="color: var(--primary);">10 minutes</strong></li>
-                <li>Support : fiches de situations professionnelles documentées</li>
-                <li>Objectif : démontrer les compétences techniques et la capacité d'adaptation en entreprise</li>
-                <li>Évaluation : pertinence des solutions, qualité de la documentation, maîtrise technique</li>
+            <h2>Mes missions E5</h2>
+            <p class="lead muted" style="margin-bottom: 20px;">Chaque dossier s'ouvre au format PDF dans un nouvel onglet.</p>
+            <ul class="doc-list">
+                <li><a href="../css/images/pdf/Mission_E5/Mission1_E5_Nils_Hamitouche.pdf" target="_blank" rel="noopener"><span class="doc-ref">Mission 1</span><span class="doc-title">Refonte infrastructure réseau</span><span class="doc-type">PDF</span><span class="doc-desc">Refonte et sécurisation de l'infrastructure réseau, approche Zero Trust.</span></a></li>
+                <li><a href="../css/images/pdf/Mission_E5/Mission2_E5_Nils_Hamitouche.pdf" target="_blank" rel="noopener"><span class="doc-ref">Mission 2</span><span class="doc-title">Amélioration sécurité réseau</span><span class="doc-type">PDF</span><span class="doc-desc">Deuxième refonte : portail captif, SIEM, identités hybrides et MFA.</span></a></li>
+                <li><a href="../css/images/pdf/Mission_E5/Mission3_E5_Nils_Hamitouche.pdf" target="_blank" rel="noopener"><span class="doc-ref">Mission 3</span><span class="doc-title">TeamViewer, assistance à distance</span><span class="doc-type">PDF</span><span class="doc-desc">Migration du client TeamViewer pour la supervision des magasins.</span></a></li>
+                <li><a href="../css/images/pdf/Mission_E5/Mission4_E5_Nils_Hamitouche.pdf" target="_blank" rel="noopener"><span class="doc-ref">Mission 4</span><span class="doc-title">Migration vers le cloud, Microsoft 365</span><span class="doc-type">PDF</span><span class="doc-desc">Passage d'Office 2013 à Microsoft 365 par déploiement GPO.</span></a></li>
+                <li><a href="../css/images/pdf/Mission_E5/Mission5_E5_Nils_Hamitouche.pdf" target="_blank" rel="noopener"><span class="doc-ref">Mission 5</span><span class="doc-title">Supervision et gestion des incidents</span><span class="doc-type">PDF</span><span class="doc-desc">Chaîne Zabbix, GLPI et Discord : détection, ticket, notification.</span></a></li>
+                <li><a href="../css/images/pdf/Mission_E5/Mission6_E5_Nils_Hamitouche.pdf" target="_blank" rel="noopener"><span class="doc-ref">Mission 6</span><span class="doc-title">Sécurisation des accès distants</span><span class="doc-type">PDF</span><span class="doc-desc">VPN Headscale, reverse proxy Traefik et DNS Pi-hole.</span></a></li>
             </ul>
-        </div>
+        </section>
 
-        <!-- Section Mes Missions E5 -->
-        <section style="margin-top: 50px;">
-            <h2 class="section-title">Mes Missions E5</h2>
-            <p class="section-intro" style="margin-bottom: 35px;">
-                Retrouvez ci-dessous les missions que j'ai réalisées en entreprise dans le cadre de l'épreuve E5, 
-                illustrant mes compétences en administration systèmes et réseaux.
-            </p>
+        <section>
+            <h2>Missions professionnelles en entreprise</h2>
+            <div class="prose">
+                <p>
+                    Les missions en entreprise correspondent aux travaux réalisés en stage ou en alternance dans le cadre de l'épreuve E5.
+                    Elles illustrent les compétences techniques acquises en conditions réelles :
+                    déploiement d'infrastructures, administration de serveurs, configuration réseau,
+                    mise en place de solutions de sécurité, ou encore gestion des utilisateurs.
+                </p>
+            </div>
+        </section>
 
-            <div style="display: flex; justify-content: center;">
-                <div style="position: relative; display: inline-block;">
-                    <button id="dropdown-btn" style="
-                        display: flex;
-                        flex-direction: column;
-                        align-items: center;
-                        gap: 12px;
-                        padding: 30px 40px;
-                        background: rgba(0, 212, 255, 0.05);
-                        border: 1px solid rgba(0, 212, 255, 0.3);
-                        border-radius: 16px;
-                        text-decoration: none;
-                        cursor: pointer;
-                        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-                        min-width: 220px;
-                        position: relative;
-                        overflow: visible;
-                        color: var(--text);
-                        font-family: inherit;">
-                        <span style="font-size: 2rem;">📋</span>
-                        <span style="
-                            font-family: 'Montserrat', sans-serif;
-                            font-weight: 700;
-                            font-size: 0.85rem;
-                            text-transform: uppercase;
-                            letter-spacing: 2px;
-                            color: var(--primary);">
-                            Mes Missions E5
-                        </span>
-                        <span style="
-                            font-size: 0.78rem;
-                            color: var(--gray);
-                            font-weight: 300;">
-                            Sélectionner une mission ▼
-                        </span>
-                        <div style="
-                            position: absolute;
-                            bottom: 0; left: 0;
-                            width: 100%; height: 3px;
-                            background: linear-gradient(90deg, transparent, var(--primary), transparent);
-                            opacity: 0;
-                            transition: opacity 0.3s ease;"
-                            class="btn-underline">
-                        </div>
-                    </button>
-
-                    <!-- Dropdown Menu -->
-                    <div id="dropdown-menu" style="
-                        display: none;
-                        position: absolute;
-                        background-color: rgba(20, 20, 30, 0.95);
-                        backdrop-filter: blur(10px);
-                        min-width: 320px;
-                        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-                        border: 1px solid rgba(0, 212, 255, 0.3);
-                        border-radius: 12px;
-                        z-index: 1000;
-                        top: 100%;
-                        left: 0;
-                        margin-top: 10px;
-                        overflow: hidden;">
-
-                        <a href="../css/images/pdf/Mission_E5/Mission1_E5_Nils_Hamitouche.pdf" target="_blank" style="
-                            color: var(--text);
-                            padding: 15px 20px;
-                            text-decoration: none;
-                            display: flex;
-                            align-items: center;
-                            gap: 12px;
-                            transition: all 0.3s ease;
-                            border-bottom: 1px solid rgba(0, 212, 255, 0.1);">
-                            <span style="font-size: 1.2rem;">📄</span>
-                            <div>
-                                <div style="
-                                    font-family: 'Montserrat', sans-serif;
-                                    font-weight: 600;
-                                    font-size: 0.9rem;
-                                    color: var(--primary);">
-                                    Mission 1
-                                </div>
-                                <div style="
-                                    font-size: 0.75rem;
-                                    color: var(--gray);
-                                    margin-top: 3px;">
-                                    Refonte infrastructure réseau
-                                </div>
-                            </div>
-                        </a>
-
-                        <a href="../css/images/pdf/Mission_E5/Mission2_E5_Nils_Hamitouche.pdf" target="_blank" style="
-                            color: var(--text);
-                            padding: 15px 20px;
-                            text-decoration: none;
-                            display: flex;
-                            align-items: center;
-                            gap: 12px;
-                            transition: all 0.3s ease;
-                            border-bottom: 1px solid rgba(0, 212, 255, 0.1);">
-                            <span style="font-size: 1.2rem;">📄</span>
-                            <div>
-                                <div style="
-                                    font-family: 'Montserrat', sans-serif;
-                                    font-weight: 600;
-                                    font-size: 0.9rem;
-                                    color: var(--primary);">
-                                    Mission 2
-                                </div>
-                                <div style="
-                                    font-size: 0.75rem;
-                                    color: var(--gray);
-                                    margin-top: 3px;">
-                                    Amélioration sécurité réseau
-                                </div>
-                            </div>
-                        </a>
-
-                        <a href="../css/images/pdf/Mission_E5/Mission3_E5_Nils_Hamitouche.pdf" target="_blank" style="
-                            color: var(--text);
-                            padding: 15px 20px;
-                            text-decoration: none;
-                            display: flex;
-                            align-items: center;
-                            gap: 12px;
-                            transition: all 0.3s ease;">
-                            <span style="font-size: 1.2rem;">📄</span>
-                            <div>
-                                <div style="
-                                    font-family: 'Montserrat', sans-serif;
-                                    font-weight: 600;
-                                    font-size: 0.9rem;
-                                    color: var(--primary);">
-                                    Mission 3
-                                </div>
-                                <div style="
-                                    font-size: 0.75rem;
-                                    color: var(--gray);
-                                    margin-top: 3px;">
-                                    Teamwiever - Assistance à distance
-                                </div>
-                            </div>
-                        </a>
-
-                        <a href="../css/images/pdf/Mission_E5/Mission4_E5_Nils_Hamitouche.pdf" target="_blank" style="
-                            color: var(--text);
-                            padding: 15px 20px;
-                            text-decoration: none;
-                            display: flex;
-                            align-items: center;
-                            gap: 12px;
-                            transition: all 0.3s ease;
-                            border-bottom: 1px solid rgba(0, 212, 255, 0.1);">
-                            <span style="font-size: 1.2rem;">📄</span>
-                            <div>
-                                <div style="
-                                    font-family: 'Montserrat', sans-serif;
-                                    font-weight: 600;
-                                    font-size: 0.9rem;
-                                    color: var(--primary);">
-                                    Mission 4
-                                </div>
-                                <div style="
-                                    font-size: 0.75rem;
-                                    color: var(--gray);
-                                    margin-top: 3px;">
-                                    Migration d'infrastructure vers le cloud - Microsoft 365
-                                </div>
-                            </div>
-                        </a>
-
-                        <a href="../css/images/pdf/Mission_E5/Mission5_E5_Nils_Hamitouche.pdf" target="_blank" style="
-                            color: var(--text);
-                            padding: 15px 20px;
-                            text-decoration: none;
-                            display: flex;
-                            align-items: center;
-                            gap: 12px;
-                            transition: all 0.3s ease;
-                            border-bottom: 1px solid rgba(0, 212, 255, 0.1);">
-                            <span style="font-size: 1.2rem;">📄</span>
-                            <div>
-                                <div style="
-                                    font-family: 'Montserrat', sans-serif;
-                                    font-weight: 600;
-                                    font-size: 0.9rem;
-                                    color: var(--primary);">
-                                    Mission 5
-                                </div>
-                                <div style="
-                                    font-size: 0.75rem;
-                                    color: var(--gray);
-                                    margin-top: 3px;">
-                                    Supervision et gestion des incidents - Zabbix, GLPI, Discord
-                                </div>
-                            </div>
-                        </a>
-
-                        <a href="../css/images/pdf/Mission_E5/Mission6_E5_Nils_Hamitouche.pdf" target="_blank" style="
-                            color: var(--text);
-                            padding: 15px 20px;
-                            text-decoration: none;
-                            display: flex;
-                            align-items: center;
-                            gap: 12px;
-                            transition: all 0.3s ease;">
-                            <span style="font-size: 1.2rem;">📄</span>
-                            <div>
-                                <div style="
-                                    font-family: 'Montserrat', sans-serif;
-                                    font-weight: 600;
-                                    font-size: 0.9rem;
-                                    color: var(--primary);">
-                                    Mission 6
-                                </div>
-                                <div style="
-                                    font-size: 0.75rem;
-                                    color: var(--gray);
-                                    margin-top: 3px;">
-                                    Sécurisation des accès distants - Headscale, Traefik, Pi-hole
-                                </div>
-                            </div>
-                        </a>
-                    </div>
+        <section>
+            <div class="columns">
+                <div>
+                    <h3>Documentation des situations</h3>
+                    <p>
+                        Chaque mission est documentée sous forme de fiche de situation professionnelle,
+                        présentant le contexte de l'entreprise, les besoins identifiés, les objectifs fixés,
+                        les contraintes techniques et organisationnelles à respecter.
+                    </p>
+                    <p>
+                        La documentation permet de retracer le cheminement technique et les décisions prises
+                        tout au long de la réalisation de la mission.
+                    </p>
+                </div>
+                <div>
+                    <h3>Réalisations techniques</h3>
+                    <p>
+                        Les actions menées comprennent l'installation et la configuration de serveurs,
+                        le déploiement d'infrastructures réseau, la mise en place de solutions de virtualisation,
+                        la sécurisation des systèmes, et l'automatisation de tâches d'administration.
+                    </p>
+                    <p>
+                        Chaque mission se conclut par une présentation des résultats obtenus,
+                        une analyse critique et les perspectives d'amélioration envisagées.
+                    </p>
                 </div>
             </div>
         </section>
 
-    </div>
+        <section>
+            <h2>Présentation des missions lors de l'oral E5</h2>
+            <div class="facts">
+                <dl>
+                    <dt>Durée de présentation</dt><dd>10 minutes</dd>
+                    <dt>Échange avec le jury</dt><dd>10 minutes</dd>
+                    <dt>Support</dt><dd>Fiches de situations professionnelles documentées</dd>
+                    <dt>Objectif</dt><dd>Démontrer les compétences techniques et la capacité d'adaptation en entreprise</dd>
+                    <dt>Évaluation</dt><dd>Pertinence des solutions, qualité de la documentation, maîtrise technique</dd>
+                </dl>
+            </div>
+        </section>
+    </main>
 
-    <canvas id="canvas-particles"></canvas>
+    <footer class="site-footer">
+        <span>Nils Hamitouche, BTS SIO option SISR, session 2025-2027</span>
+        <a href="mailto:nils.hamitouche@gmail.com">nils.hamitouche@gmail.com</a>
+    </footer>
+
     <script src="../js/script.js"></script>
-
-    <!-- Dropdown menu script -->
-    <script>
-        const dropdownBtn = document.getElementById('dropdown-btn');
-        const dropdownMenu = document.getElementById('dropdown-menu');
-        const btnUnderline = dropdownBtn.querySelector('.btn-underline');
-
-        // Toggle dropdown
-        dropdownBtn.addEventListener('click', () => {
-            if (dropdownMenu.style.display === 'none' || dropdownMenu.style.display === '') {
-                dropdownMenu.style.display = 'block';
-                dropdownBtn.style.background = 'rgba(0, 212, 255, 0.10)';
-                dropdownBtn.style.borderColor = 'rgba(0, 212, 255, 0.7)';
-                dropdownBtn.style.borderBottomLeftRadius = '0';
-                dropdownBtn.style.borderBottomRightRadius = '0';
-                btnUnderline.style.opacity = '1';
-            } else {
-                dropdownMenu.style.display = 'none';
-                dropdownBtn.style.background = 'rgba(0, 212, 255, 0.05)';
-                dropdownBtn.style.borderColor = 'rgba(0, 212, 255, 0.3)';
-                dropdownBtn.style.borderRadius = '16px';
-                btnUnderline.style.opacity = '0';
-            }
-        });
-
-        // Close dropdown when clicking outside
-        document.addEventListener('click', (e) => {
-            if (!e.target.closest('[style*="position: relative"]')) {
-                dropdownMenu.style.display = 'none';
-                dropdownBtn.style.background = 'rgba(0, 212, 255, 0.05)';
-                dropdownBtn.style.borderColor = 'rgba(0, 212, 255, 0.3)';
-                dropdownBtn.style.borderRadius = '16px';
-                btnUnderline.style.opacity = '0';
-            }
-        });
-
-        // Hover effect on button
-        dropdownBtn.addEventListener('mouseenter', () => {
-            if (dropdownMenu.style.display === 'none' || dropdownMenu.style.display === '') {
-                dropdownBtn.style.background = 'rgba(0, 212, 255, 0.10)';
-                dropdownBtn.style.borderColor = 'rgba(0, 212, 255, 0.7)';
-                dropdownBtn.style.transform = 'translateY(-5px)';
-                dropdownBtn.style.boxShadow = '0 15px 35px rgba(0,0,0,0.4), 0 0 25px rgba(0, 212, 255, 0.2)';
-                btnUnderline.style.opacity = '1';
-            }
-        });
-
-        dropdownBtn.addEventListener('mouseleave', () => {
-            if (dropdownMenu.style.display === 'none' || dropdownMenu.style.display === '') {
-                dropdownBtn.style.background = 'rgba(0, 212, 255, 0.05)';
-                dropdownBtn.style.borderColor = 'rgba(0, 212, 255, 0.3)';
-                dropdownBtn.style.transform = 'translateY(0)';
-                dropdownBtn.style.boxShadow = 'none';
-                btnUnderline.style.opacity = '0';
-            }
-        });
-
-        // Hover effect on dropdown items
-        document.querySelectorAll('#dropdown-menu > a').forEach(item => {
-            item.addEventListener('mouseenter', () => {
-                item.style.background = 'rgba(0, 212, 255, 0.1)';
-                item.style.paddingLeft = '25px';
-            });
-            item.addEventListener('mouseleave', () => {
-                item.style.background = 'transparent';
-                item.style.paddingLeft = '20px';
-            });
-        });
-    </script>
-
 </body>
 </html>

@@ -1,29 +1,24 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon Portfolio - Accueil</title>
+    <title>Nils Hamitouche — Portfolio BTS SIO SISR</title>
+    <meta name="description" content="Portfolio de Nils Hamitouche, étudiant en BTS SIO option SISR.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
+<body>
 
-<body class="home-page">
-
-    <nav class="navbar">
-        <div class="logo">NILS HAMITOUCHE</div>
-
-        <div class="menu-hamburger" id="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-
+    <nav class="navbar" aria-label="Navigation principale">
+        <a class="logo" href="index.html">Nils Hamitouche <span>BTS SIO SISR</span></a>
+        <button class="menu-hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
         <ul class="nav-links" id="nav-links">
-            <li><a href="index.html" class="active">Accueil</a></li>
+            <li><a href="index.html" class="active" aria-current="page">Accueil</a></li>
             <li><a href="profil.html">Profil</a></li>
             <li><a href="bts_sio.html">BTS SIO</a></li>
             <li><a href="entreprise.html">Entreprise</a></li>
@@ -34,18 +29,44 @@
         </ul>
     </nav>
 
-    <main class="hero-section">
-        <div class="hero-content">
-            <h1>Nils Hamitouche</h1>
-            <p>Étudiant en BTS SIO - Option SISR</p>
-            <div class="actions">
-                <a href="profil.html" class="btn">Découvrir mon profil</a>
-                <a href="contact.html" class="btn btn-outline">Me contacter</a>
+    <main class="page">
+        <div class="home-intro">
+            <div>
+                <h1>Nils Hamitouche</h1>
+                <p class="role">Étudiant en BTS SIO option SISR, en alternance dans l'exploitation informatique.</p>
+                <div class="actions">
+                    <a href="profil.html" class="btn">Découvrir mon profil</a>
+                    <a href="contact.html" class="btn btn-outline">Me contacter</a>
+                </div>
+            </div>
+            <div class="home-card">
+                <dl>
+                    <dt>Formation</dt><dd>BTS SIO, option SISR</dd>
+                    <dt>Session</dt><dd>2025-2027</dd>
+                    <dt>Domaines</dt><dd>Réseaux, systèmes, sécurité</dd>
+                </dl>
             </div>
         </div>
+
+        <section aria-labelledby="sommaire">
+            <h2 id="sommaire">Contenu du portfolio</h2>
+            <ul class="index-list">
+                <li><a href="profil.html"><span class="index-name">Profil</span><span class="index-desc">Mon parcours et mes compétences.</span></a></li>
+                <li><a href="bts_sio.html"><span class="index-name">BTS SIO</span><span class="index-desc">La formation et les deux options, SISR et SLAM.</span></a></li>
+                <li><a href="entreprise.html"><span class="index-name">Entreprise</span><span class="index-desc">Le contexte de mon alternance.</span></a></li>
+                <li><a href="certif.html"><span class="index-name">Certifications</span><span class="index-desc">Formations suivies, classées par domaine.</span></a></li>
+                <li><a href="epreuve_E5.html"><span class="index-name">Épreuve E5</span><span class="index-desc">Veille technologique sur le Zero Trust et missions professionnelles.</span></a></li>
+                <li><a href="epreuve_E6.html"><span class="index-name">Épreuve E6</span><span class="index-desc">Administration des systèmes et des réseaux : projets d'infrastructure.</span></a></li>
+                <li><a href="contact.html"><span class="index-name">Contact</span><span class="index-desc">E-mail, LinkedIn et GitHub.</span></a></li>
+            </ul>
+        </section>
     </main>
 
+    <footer class="site-footer">
+        <span>Nils Hamitouche, BTS SIO option SISR, session 2025-2027</span>
+        <a href="mailto:nils.hamitouche@gmail.com">nils.hamitouche@gmail.com</a>
+    </footer>
+
     <script src="js/script.js"></script>
-    <canvas id="canvas-particles"></canvas>
 </body>
 </html>

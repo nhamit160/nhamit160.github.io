@@ -3,236 +3,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Veille Technologique - Portfolio Nils Hamitouche</title>
-
-    <!-- Polices -->
+    <title>Veille technologique E5 — Nils Hamitouche</title>
+    <meta name="description" content="Portfolio de Nils Hamitouche, étudiant en BTS SIO option SISR.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@700;800&display=swap">
-
-    <!-- CSS -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
     <link rel="stylesheet" href="../css/style.css">
 </head>
+<body>
 
-<body class="sub-page">
-
-    <!-- NAVIGATION -->
-    <nav class="navbar">
-        <div class="logo">NILS HAMITOUCHE</div>
-
-        <div class="menu-hamburger" id="hamburger">
+    <nav class="navbar" aria-label="Navigation principale">
+        <a class="logo" href="../index.html">Nils Hamitouche <span>BTS SIO SISR</span></a>
+        <button class="menu-hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
             <span></span><span></span><span></span>
-        </div>
-
+        </button>
         <ul class="nav-links" id="nav-links">
             <li><a href="../index.html">Accueil</a></li>
             <li><a href="../profil.html">Profil</a></li>
             <li><a href="../bts_sio.html">BTS SIO</a></li>
             <li><a href="../entreprise.html">Entreprise</a></li>
             <li><a href="../certif.html">Certifications</a></li>
-            <li><a href="../epreuve_E5.html" class="active">E5</a></li>
+            <li><a href="../epreuve_E5.html" class="active" aria-current="page">E5</a></li>
             <li><a href="../epreuve_E6.html">E6</a></li>
             <li><a href="../contact.html">Contact</a></li>
         </ul>
     </nav>
 
-    <!-- HEADER -->
-    <header class="sub-header">
-        <h1 class="text-gradient">Veille Technologique</h1>
-        <p style="color: var(--gray); font-size: 0.95rem; margin-top: 8px; letter-spacing: 2px; text-transform: uppercase; font-family: 'Montserrat', sans-serif;">Modèle Zero Trust — Épreuve E5</p>
-    </header>
-    
+    <main class="page">
+        <header class="page-header">
+            <p class="breadcrumb"><a href="../epreuve_E5.html">Épreuve E5</a></p>
+            <h1>Veille technologique</h1>
+            <p>Le modèle Zero Trust, épreuve E5</p>
+        </header>
 
-    <!-- CONTENU PRINCIPAL -->
-    <main class="content-container">
-
-        <!-- Intro -->
         <section>
-            <h2 class="section-title">Le modèle Zero Trust</h2>
-            <p class="section-intro">
-                Dans le cadre de l'épreuve E5, j'ai mené une veille technologique approfondie sur l'adoption du modèle Zero Trust 
-                dans la sécurisation des réseaux d'entreprise. Cette approche révolutionne la manière dont les organisations 
-                protègent leurs infrastructures en remplaçant le paradigme "faire confiance mais vérifier" par "ne jamais faire confiance, toujours vérifier".
+            <h2>Le modèle Zero Trust</h2>
+            <p class="lead">
+                Dans le cadre de l'épreuve E5, j'ai mené une veille technologique approfondie sur l'adoption du modèle Zero Trust
+                dans la sécurisation des réseaux d'entreprise. Cette approche révolutionne la manière dont les organisations
+                protègent leurs infrastructures en remplaçant le paradigme « faire confiance mais vérifier » par « ne jamais faire confiance, toujours vérifier ».
             </p>
         </section>
 
-        <!-- MÉTHODOLOGIE DE VEILLE -->
-        <section style="margin-top: 50px;">
-            <h2 class="section-title">Ma Méthodologie de Veille</h2>
-
-            <div class="design-grid">
-                <div class="design-card">
-                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                        <div style="
-                            width: 40px; height: 40px; border-radius: 10px;
-                            background: rgba(0, 212, 255, 0.1);
-                            border: 1px solid rgba(0, 212, 255, 0.3);
-                            display: flex; align-items: center; justify-content: center;
-                            font-size: 1.2rem; flex-shrink: 0;">
-                            📡
-                        </div>
-                        <h3 class="design-card-title" style="margin-bottom: 0;">Outils de Veille</h3>
-                    </div>
-                    <p class="design-card-text">
-                        Flux RSS Google News ciblé sur le Zero Trust Network Access (ZTNA), permettant une agrégation 
-                        automatique des dernières actualités, innovations et retours d'expérience du secteur.
+        <section>
+            <h2>Ma méthodologie de veille</h2>
+            <div class="columns">
+                <div>
+                    <h3>Outils de veille</h3>
+                    <p>
+                        Flux RSS ciblé sur le Zero Trust Network Access (ZTNA), alimenté par Google News et des sites spécialisés en sécurité,
+                        permettant une agrégation automatique des dernières actualités, innovations et retours d'expérience du secteur.
                     </p>
                 </div>
-
-                <div class="design-card">
-                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                        <div style="
-                            width: 40px; height: 40px; border-radius: 10px;
-                            background: rgba(0, 212, 255, 0.1);
-                            border: 1px solid rgba(0, 212, 255, 0.3);
-                            display: flex; align-items: center; justify-content: center;
-                            font-size: 1.2rem; flex-shrink: 0;">
-                            📅
-                        </div>
-                        <h3 class="design-card-title" style="margin-bottom: 0;">Fréquence</h3>
-                    </div>
-                    <p class="design-card-text">
-                        Consultation hebdomadaire avec synthèse mensuelle des tendances majeures. 
+                <div>
+                    <h3>Fréquence</h3>
+                    <p>
+                        Consultation hebdomadaire avec synthèse mensuelle des tendances majeures.
                         Surveillance continue des sources premium : Microsoft, Palo Alto, Zscaler, DarkReading.
                     </p>
                 </div>
-
-                <div class="design-card">
-                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                        <div style="
-                            width: 40px; height: 40px; border-radius: 10px;
-                            background: rgba(0, 212, 255, 0.1);
-                            border: 1px solid rgba(0, 212, 255, 0.3);
-                            display: flex; align-items: center; justify-content: center;
-                            font-size: 1.2rem; flex-shrink: 0;">
-                            🎯
-                        </div>
-                        <h3 class="design-card-title" style="margin-bottom: 0;">Objectifs</h3>
-                    </div>
-                    <p class="design-card-text">
-                        Anticiper les évolutions du modèle Zero Trust, identifier les meilleures pratiques 
+                <div>
+                    <h3>Objectifs</h3>
+                    <p>
+                        Anticiper les évolutions du modèle Zero Trust, identifier les meilleures pratiques
                         et comprendre les enjeux de migration pour les infrastructures réseau actuelles.
                     </p>
                 </div>
             </div>
         </section>
 
-        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 50px 0;">
-
-        <!-- SECTION ANALYSE APPROFONDIE -->
-        <section class="design-section">
-            <h2 class="section-title">Analyse Approfondie du Modèle Zero Trust</h2>
-
-            <p class="section-intro">
-                Le modèle Zero Trust repose sur trois piliers fondamentaux qui transforment radicalement 
+        <section>
+            <h2>Analyse approfondie du modèle Zero Trust</h2>
+            <p class="lead" style="margin-bottom: 28px;">
+                Le modèle Zero Trust repose sur trois piliers fondamentaux qui transforment radicalement
                 l'approche traditionnelle de la sécurité réseau.
             </p>
-
-            <div class="design-grid">
-
-                <div class="design-card">
-                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                        <div style="
-                            width: 40px; height: 40px; border-radius: 10px;
-                            background: rgba(0, 212, 255, 0.1);
-                            border: 1px solid rgba(0, 212, 255, 0.3);
-                            display: flex; align-items: center; justify-content: center;
-                            font-size: 1.2rem; flex-shrink: 0;">
-                            🔒
-                        </div>
-                        <h3 class="design-card-title" style="margin-bottom: 0;">Micro-segmentation Réseau</h3>
-                    </div>
-                    <p class="design-card-text">
-                        Division du réseau en zones granulaires sécurisées. Contrairement au modèle périmétrique, 
-                        la micro-segmentation limite les déplacements latéraux d'un attaquant et réduit drastiquement 
+            <div class="columns">
+                <div>
+                    <h3>Micro-segmentation réseau</h3>
+                    <p>
+                        Division du réseau en zones granulaires sécurisées. Contrairement au modèle périmétrique,
+                        la micro-segmentation limite les déplacements latéraux d'un attaquant et réduit drastiquement
                         la surface d'attaque en isolant chaque charge de travail.
                     </p>
                 </div>
-
-                <div class="design-card">
-                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                        <div style="
-                            width: 40px; height: 40px; border-radius: 10px;
-                            background: rgba(0, 212, 255, 0.1);
-                            border: 1px solid rgba(0, 212, 255, 0.3);
-                            display: flex; align-items: center; justify-content: center;
-                            font-size: 1.2rem; flex-shrink: 0;">
-                            👤
-                        </div>
-                        <h3 class="design-card-title" style="margin-bottom: 0;">IAM & Authentification Forte</h3>
-                    </div>
-                    <p class="design-card-text">
-                        Mise en œuvre de l'Identity and Access Management (IAM) avec authentification multi-facteurs (MFA) 
-                        et principe du moindre privilège. Garantit que seul l'utilisateur légitime, sur un appareil de confiance, 
+                <div>
+                    <h3>IAM et authentification forte</h3>
+                    <p>
+                        Mise en œuvre de l'Identity and Access Management (IAM) avec authentification multi-facteurs (MFA)
+                        et principe du moindre privilège. Garantit que seul l'utilisateur légitime, sur un appareil de confiance,
                         accède aux ressources critiques.
                     </p>
                 </div>
-
-                <div class="design-card">
-                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                        <div style="
-                            width: 40px; height: 40px; border-radius: 10px;
-                            background: rgba(0, 212, 255, 0.1);
-                            border: 1px solid rgba(0, 212, 255, 0.3);
-                            display: flex; align-items: center; justify-content: center;
-                            font-size: 1.2rem; flex-shrink: 0;">
-                            🌐
-                        </div>
-                        <h3 class="design-card-title" style="margin-bottom: 0;">ZTNA — Zero Trust Network Access</h3>
-                    </div>
-                    <p class="design-card-text">
-                        Remplacement des tunnels VPN traditionnels par des accès applicatifs directs et conditionnels. 
-                        Le ZTNA offre une visibilité granulaire basée sur l'état de santé du poste client, 
+                <div>
+                    <h3>ZTNA, Zero Trust Network Access</h3>
+                    <p>
+                        Remplacement des tunnels VPN traditionnels par des accès applicatifs directs et conditionnels.
+                        Le ZTNA offre une visibilité granulaire basée sur l'état de santé du poste client,
                         l'identité de l'utilisateur et le contexte d'accès.
                     </p>
                 </div>
-
             </div>
         </section>
 
-        <hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.1); margin: 50px 0;">
-
-        <!-- FLUX D'ACTUALITÉS -->
         <section class="veille-flux">
-
-            <h2 class="section-title">Flux d'actualités en direct</h2>
-
-            <p class="section-intro">
-                Ce flux d'actualités regroupe automatiquement les dernières informations publiées sur 
-                le <strong>Zero Trust Network Access (ZTNA)</strong>. Il me permet de suivre en temps réel 
-                les évolutions du modèle Zero Trust, les nouvelles menaces, les innovations technologiques 
+            <h2>Flux d'actualités</h2>
+            <p class="lead">
+                Ce flux regroupe automatiquement les dernières informations publiées sur
+                le <strong>Zero Trust Network Access (ZTNA)</strong>. Il me permet de suivre
+                les évolutions du modèle Zero Trust, les nouvelles menaces, les innovations technologiques
                 et les retours d'expérience des entreprises.
             </p>
+            <ul class="ticks" style="margin: 20px 0 28px;">
+                <li>Articles liés au Zero Trust et au ZTNA uniquement</li>
+                <li>Sources variées : Google News, The Hacker News, BleepingComputer, Dark Reading, Help Net Security, SecurityWeek</li>
+                <li>Mise à jour automatique toutes les 6 heures</li>
+            </ul>
 
-            <div class="flux-info-box">
-                <h3>Pourquoi ce flux Google News ?</h3>
-                <ul>
-                    <li>🔹 Articles exclusivement liés au Zero Trust Network Access</li>
-                    <li>🔹 Sources variées : Microsoft, Palo Alto, Zscaler, DarkReading…</li>
-                    <li>🔹 Mise à jour en continu pour une veille actualisée</li>
-                    <li>🔹 Fiable et pertinent pour une veille technologique E5</li>
-                </ul>
+            <div id="feed-container" aria-live="polite">
+                <p class="feed-status">Chargement du flux d'actualités…</p>
             </div>
 
-            <div id="feed-container">
-                <div class="loader" style="text-align:center; padding: 50px; color: #00d4ff;">
-                    Chargement du flux d'informations...
-                </div>
-            </div>
-
-            <p class="flux-conclusion" style="margin-top: 40px;">
-                Ce suivi continu me permet d'alimenter ma veille technologique et d'anticiper 
+            <p class="muted" style="margin-top: 32px; max-width: var(--measure);">
+                Ce suivi continu me permet d'alimenter ma veille technologique et d'anticiper
                 les évolutions du modèle Zero Trust dans les environnements professionnels.
             </p>
-
         </section>
-
     </main>
 
-    <canvas id="canvas-particles"></canvas>
+    <footer class="site-footer">
+        <span>Nils Hamitouche, BTS SIO option SISR, session 2025-2027</span>
+        <a href="mailto:nils.hamitouche@gmail.com">nils.hamitouche@gmail.com</a>
+    </footer>
 
-    <!-- SCRIPT -->
     <script src="../js/script.js"></script>
-
 </body>
 </html>

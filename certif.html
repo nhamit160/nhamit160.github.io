@@ -3,70 +3,66 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Certifications - Portfolio Nils Hamitouche</title>
+    <title>Certifications — Nils Hamitouche</title>
+    <meta name="description" content="Portfolio de Nils Hamitouche, étudiant en BTS SIO option SISR.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
+<body>
 
-<body class="sub-page">
-
-    <nav class="navbar">
-        <div class="logo">NILS HAMITOUCHE</div>
-        <div class="menu-hamburger" id="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
+    <nav class="navbar" aria-label="Navigation principale">
+        <a class="logo" href="index.html">Nils Hamitouche <span>BTS SIO SISR</span></a>
+        <button class="menu-hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
         <ul class="nav-links" id="nav-links">
             <li><a href="index.html">Accueil</a></li>
             <li><a href="profil.html">Profil</a></li>
             <li><a href="bts_sio.html">BTS SIO</a></li>
             <li><a href="entreprise.html">Entreprise</a></li>
-            <li><a href="certif.html" class="active">Certifications</a></li>
+            <li><a href="certif.html" class="active" aria-current="page">Certifications</a></li>
             <li><a href="epreuve_E5.html">E5</a></li>
             <li><a href="epreuve_E6.html">E6</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
     </nav>
 
-    <header class="sub-header">
-        <h1 class="text-gradient">Certifications</h1>
-        <p style="color: var(--gray); font-size: 0.95rem; margin-top: 8px; letter-spacing: 2px; text-transform: uppercase; font-family: 'Montserrat', sans-serif;">Classées par domaine de compétences</p>
-    </header>
+    <main class="page">
+        <header class="page-header">
+            <h1>Certifications</h1>
+            <p>Classées par domaine de compétences.</p>
+        </header>
 
-    <section class="content-container">
+        <section>
+            <h2>Mes domaines</h2>
+            <div class="certif-grid">
+                <a href="certif/certif_reseau.html" class="certif-card">
+                    <img src="css/images/main_reseau.webp" alt="Certifications Réseau" loading="lazy">
+                    <span class="certif-label">Réseaux et infrastructures</span>
+                </a>
+                <a href="certif/certif_cybersecurite.html" class="certif-card">
+                    <img src="css/images/main_cybersecurite.webp" alt="Certifications Cybersécurité" loading="lazy">
+                    <span class="certif-label">Cybersécurité</span>
+                </a>
+                <a href="certif/certif_cloud.html" class="certif-card">
+                    <img src="css/images/main_cloud.webp" alt="Certifications Cloud" loading="lazy">
+                    <span class="certif-label">Cloud et DevOps</span>
+                </a>
+                <a href="certif/certif_dev.html" class="certif-card">
+                    <img src="css/images/main_dev.webp" alt="Certifications Développement" loading="lazy">
+                    <span class="certif-label">Développement</span>
+                </a>
+            </div>
+        </section>
+    </main>
 
-        <h2 class="section-title">Mes domaines</h2>
+    <footer class="site-footer">
+        <span>Nils Hamitouche, BTS SIO option SISR, session 2025-2027</span>
+        <a href="mailto:nils.hamitouche@gmail.com">nils.hamitouche@gmail.com</a>
+    </footer>
 
-        <div class="certif-grid">
-
-            <a href="certif/certif_reseau.html" class="certif-card">
-                <img src="css/images/main_reseau.webp" alt="Certifications Réseau">
-                <div class="certif-label">Réseaux & Infrastructures</div>
-            </a>
-
-            <a href="certif/certif_cybersecurite.html" class="certif-card">
-                <img src="css/images/main_cybersecurite.webp" alt="Certifications Cybersécurité">
-                <div class="certif-label">Cybersécurité</div>
-            </a>
-
-            <a href="certif/certif_cloud.html" class="certif-card">
-                <img src="css/images/main_cloud.webp" alt="Certifications Cloud">
-                <div class="certif-label">Cloud & DevOps</div>
-            </a>
-
-            <a href="certif/certif_dev.html" class="certif-card">
-                <img src="css/images/main_dev.webp" alt="Certifications Développement">
-                <div class="certif-label">Développement</div>
-            </a>
-
-        </div>
-
-    </section>
-
-    <canvas id="canvas-particles"></canvas>
     <script src="js/script.js"></script>
 </body>
 </html>

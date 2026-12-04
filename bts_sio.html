@@ -3,25 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BTS SIO - Portfolio Nils Hamitouche</title>
+    <title>BTS SIO — Nils Hamitouche</title>
+    <meta name="description" content="Portfolio de Nils Hamitouche, étudiant en BTS SIO option SISR.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="sub-page">
+<body>
 
-    <nav class="navbar">
-        <div class="logo">NILS HAMITOUCHE</div>
-        <div class="menu-hamburger" id="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
+    <nav class="navbar" aria-label="Navigation principale">
+        <a class="logo" href="index.html">Nils Hamitouche <span>BTS SIO SISR</span></a>
+        <button class="menu-hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
         <ul class="nav-links" id="nav-links">
             <li><a href="index.html">Accueil</a></li>
             <li><a href="profil.html">Profil</a></li>
-            <li><a href="bts_sio.html" class="active">BTS SIO</a></li>
+            <li><a href="bts_sio.html" class="active" aria-current="page">BTS SIO</a></li>
             <li><a href="entreprise.html">Entreprise</a></li>
             <li><a href="certif.html">Certifications</a></li>
             <li><a href="epreuve_E5.html">E5</a></li>
@@ -30,74 +29,67 @@
         </ul>
     </nav>
 
-    <header class="sub-header">
-        <h1 class="text-gradient">BTS SIO</h1>
-        <p style="color: var(--gray); font-size: 0.95rem; margin-top: 8px; letter-spacing: 2px; text-transform: uppercase; font-family: 'Montserrat', sans-serif;">Services Informatiques aux Organisations</p>
-    </header>
-
-    <main class="content-container">
+    <main class="page">
+        <header class="page-header">
+            <h1>BTS SIO</h1>
+            <p>Services Informatiques aux Organisations</p>
+        </header>
 
         <section>
-            <h2 class="section-title">Qu'est-ce que le BTS SIO ?</h2>
-            <p class="section-intro">
-                Le BTS Services Informatiques aux Organisations est un diplôme d'État de niveau Bac+2 qui forme 
-                en deux ans des techniciens capables de gérer et d'administrer des infrastructures réseaux 
-                ou de développer des solutions logicielles. Très professionnalisant, il combine cours théoriques, 
+            <h2>Qu'est-ce que le BTS SIO ?</h2>
+            <p class="lead">
+                Le BTS Services Informatiques aux Organisations est un diplôme d'État de niveau Bac+2 qui forme
+                en deux ans des techniciens capables de gérer et d'administrer des infrastructures réseaux
+                ou de développer des solutions logicielles. Très professionnalisant, il combine cours théoriques,
                 travaux pratiques et stages en entreprise pour une insertion rapide sur le marché du travail.
-                Il propose deux spécialités : <strong style="color: var(--primary);">SISR</strong> pour les infrastructures 
-                et la cybersécurité, et <strong style="color: var(--primary);">SLAM</strong> pour le développement applicatif.
+                Il propose deux spécialités : <strong>SISR</strong> pour les infrastructures
+                et la cybersécurité, et <strong>SLAM</strong> pour le développement applicatif.
             </p>
         </section>
 
-        <section style="margin-top: 40px;">
-            <h2 class="section-title">Les spécialités en détail</h2>
+        <section>
+            <h2>Les spécialités en détail</h2>
 
-            <div class="skill-card" onclick="toggleCard(this)">
-                <div class="skill-header">
-                    <h3>Aspects généraux</h3>
-                    <span class="toggle-icon">+</span>
-                </div>
-                <div class="skill-content">
+            <details class="fold">
+                <summary>Aspects généraux</summary>
+                <div class="fold-body">
                     <ul>
                         <li>Le BTS SIO forme en deux ans des techniciens capables de gérer et d'administrer des infrastructures réseaux ou de développer des solutions logicielles.</li>
                         <li>Il propose deux spécialités : SISR pour les passionnés d'infrastructure et de cybersécurité, ou SLAM pour ceux qui préfèrent la programmation et la création d'applications.</li>
                         <li>Ce diplôme très professionnalisant combine cours théoriques, TP concrets et stages en entreprise pour une insertion rapide sur le marché du travail.</li>
                     </ul>
                 </div>
-            </div>
+            </details>
 
-            <div class="skill-card" onclick="toggleCard(this)">
-                <div class="skill-header">
-                    <h3>L'option SISR</h3>
-                    <span class="toggle-icon">+</span>
-                </div>
-                <div class="skill-content">
+            <details class="fold">
+                <summary>L'option SISR</summary>
+                <div class="fold-body">
                     <ul>
-                        <li><strong style="color: var(--primary);">Le pilotage des flux (Routeurs et Switchs) :</strong> Configuration de routeurs et switchs pour segmenter le trafic via des VLANs. Maîtrise du routage statique et dynamique pour que chaque paquet de données arrive à destination par le chemin le plus rapide et le plus sûr.</li>
-                        <li><strong style="color: var(--primary);">L'administration système et services :</strong> Gestion des serveurs qui font vivre l'organisation (Active Directory, DNS, DHCP, Web). Virtualisation des environnements et automatisation des tâches via des scripts ou des outils comme Kace.</li>
-                        <li><strong style="color: var(--primary);">La forteresse numérique (Cybersécurité) :</strong> Configuration de pare-feu, VPN pour le télétravail et systèmes de détection d'intrusion. Garantie de la triade D.I.C. (Disponibilité, Intégrité, Confidentialité) des données face aux menaces extérieures.</li>
+                        <li><strong>Le pilotage des flux (Routeurs et Switchs) :</strong> Configuration de routeurs et switchs pour segmenter le trafic via des VLANs. Maîtrise du routage statique et dynamique pour que chaque paquet de données arrive à destination par le chemin le plus rapide et le plus sûr.</li>
+                        <li><strong>L'administration système et services :</strong> Gestion des serveurs qui font vivre l'organisation (Active Directory, DNS, DHCP, Web). Virtualisation des environnements et automatisation des tâches via des scripts ou des outils comme Kace.</li>
+                        <li><strong>La forteresse numérique (Cybersécurité) :</strong> Configuration de pare-feu, VPN pour le télétravail et systèmes de détection d'intrusion. Garantie de la triade D.I.C. (Disponibilité, Intégrité, Confidentialité) des données face aux menaces extérieures.</li>
                     </ul>
                 </div>
-            </div>
+            </details>
 
-            <div class="skill-card" onclick="toggleCard(this)">
-                <div class="skill-header">
-                    <h3>L'option SLAM</h3>
-                    <span class="toggle-icon">+</span>
-                </div>
-                <div class="skill-content">
+            <details class="fold">
+                <summary>L'option SLAM</summary>
+                <div class="fold-body">
                     <ul>
-                        <li><strong style="color: var(--primary);">L'art du Code (Développement Web et Applicatif) :</strong> Création de sites web dynamiques (PHP, JavaScript) et d'applications (C#, Java). Transformer un besoin métier en une interface fluide et fonctionnelle.</li>
-                        <li><strong style="color: var(--primary);">Le cœur des données (Bases de données) :</strong> Maîtrise du langage SQL pour concevoir, interroger et sécuriser des bases de données (MySQL, PostgreSQL). Modélisation des informations pour un stockage logique et une récupération instantanée.</li>
-                        <li><strong style="color: var(--primary);">La gestion de projet (Méthodes Agiles) :</strong> Travail en équipe, versioning avec Git, respect de cahiers des charges précis. Étude de la cybersécurité applicative pour éviter les injections SQL ou les failles XSS.</li>
+                        <li><strong>L'art du Code (Développement Web et Applicatif) :</strong> Création de sites web dynamiques (PHP, JavaScript) et d'applications (C#, Java). Transformer un besoin métier en une interface fluide et fonctionnelle.</li>
+                        <li><strong>Le cœur des données (Bases de données) :</strong> Maîtrise du langage SQL pour concevoir, interroger et sécuriser des bases de données (MySQL, PostgreSQL). Modélisation des informations pour un stockage logique et une récupération instantanée.</li>
+                        <li><strong>La gestion de projet (Méthodes Agiles) :</strong> Travail en équipe, versioning avec Git, respect de cahiers des charges précis. Étude de la cybersécurité applicative pour éviter les injections SQL ou les failles XSS.</li>
                     </ul>
                 </div>
-            </div>
+            </details>
         </section>
-
     </main>
 
-    <canvas id="canvas-particles"></canvas>
+    <footer class="site-footer">
+        <span>Nils Hamitouche, BTS SIO option SISR, session 2025-2027</span>
+        <a href="mailto:nils.hamitouche@gmail.com">nils.hamitouche@gmail.com</a>
+    </footer>
+
     <script src="js/script.js"></script>
 </body>
 </html>

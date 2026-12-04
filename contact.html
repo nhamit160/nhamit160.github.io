@@ -3,21 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Portfolio Nils Hamitouche</title>
+    <title>Contact — Nils Hamitouche</title>
+    <meta name="description" content="Portfolio de Nils Hamitouche, étudiant en BTS SIO option SISR.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="sub-page">
+<body>
 
-    <nav class="navbar">
-        <div class="logo">NILS HAMITOUCHE</div>
-        <div class="menu-hamburger" id="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
+    <nav class="navbar" aria-label="Navigation principale">
+        <a class="logo" href="index.html">Nils Hamitouche <span>BTS SIO SISR</span></a>
+        <button class="menu-hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
         <ul class="nav-links" id="nav-links">
             <li><a href="index.html">Accueil</a></li>
             <li><a href="profil.html">Profil</a></li>
@@ -26,207 +25,49 @@
             <li><a href="certif.html">Certifications</a></li>
             <li><a href="epreuve_E5.html">E5</a></li>
             <li><a href="epreuve_E6.html">E6</a></li>
-            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
         </ul>
     </nav>
 
-    <!-- Header de la page -->
-    <header class="sub-header">
-        <h1 class="text-gradient">Contact</h1>
-        <p style="color: var(--gray); font-size: 0.95rem; margin-top: 8px; letter-spacing: 2px; text-transform: uppercase; font-family: 'Montserrat', sans-serif;">Restons en contact</p>
-    </header>
+    <main class="page">
+        <header class="page-header">
+            <h1>Contact</h1>
+            <p>Restons en contact.</p>
+        </header>
 
-    <!-- Contenu principal -->
-    <div class="content-container">
-
-        <!-- Intro Contact -->
         <section>
-            <h2 class="section-title">Me contacter</h2>
-            <p class="section-intro">
-                N'hésitez pas à me contacter pour toute question, collaboration ou opportunité professionnelle. 
+            <h2>Me contacter</h2>
+            <p class="lead" style="margin-bottom: 24px;">
+                N'hésitez pas à me contacter pour toute question, collaboration ou opportunité professionnelle.
                 Je suis ouvert aux échanges et serai ravi de vous répondre dans les plus brefs délais.
             </p>
+            <ul class="contact-list">
+                <li><span class="c-label">E-mail</span><a href="mailto:nils.hamitouche@gmail.com">nils.hamitouche@gmail.com</a><span class="c-desc">Pour toute demande professionnelle ou question concernant mon parcours.</span></li>
+                <li><span class="c-label">LinkedIn</span><a href="https://www.linkedin.com/in/nilshamitouche" target="_blank" rel="noopener">linkedin.com/in/nilshamitouche</a><span class="c-desc">Pour suivre mon actualité professionnelle et mes projets en cours.</span></li>
+                <li><span class="c-label">GitHub</span><a href="https://github.com/nhamit160" target="_blank" rel="noopener">github.com/nhamit160</a><span class="c-desc">Mes projets et contributions, dont le code de ce site.</span></li>
+            </ul>
         </section>
 
-        <!-- Cards de contact -->
-        <div class="design-grid" style="margin-top: 40px;">
-
-            <!-- Card Email -->
-            <div class="design-card">
-                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                    <div style="
-                        width: 40px; height: 40px; border-radius: 10px;
-                        background: rgba(0, 212, 255, 0.1);
-                        border: 1px solid rgba(0, 212, 255, 0.3);
-                        display: flex; align-items: center; justify-content: center;
-                        font-size: 1.2rem; flex-shrink: 0;">
-                        📧
-                    </div>
-                    <h3 class="design-card-title" style="margin-bottom: 0;">Email</h3>
+        <section>
+            <h2>Envoyez-moi un message</h2>
+            <form class="contact-form" id="contact-form">
+                <div class="form-row">
+                    <label>Nom<input type="text" name="nom" autocomplete="name" required></label>
+                    <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
                 </div>
-                <p class="design-card-text">
-                    Pour toute demande professionnelle ou question concernant mon parcours, 
-                    vous pouvez me joindre directement par email.
-                </p>
-                <p class="design-card-text" style="margin-top: 12px;">
-                    <a href="mailto:nils.hamitouche@gmail.com" style="color: var(--primary); text-decoration: none; border-bottom: 1px solid var(--primary);">
-                        nils.hamitouche@gmail.com
-                    </a>
-                </p>
-            </div>
-
-            <!-- Card LinkedIn -->
-            <div class="design-card">
-                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                    <div style="
-                        width: 40px; height: 40px; border-radius: 10px;
-                        background: rgba(0, 212, 255, 0.1);
-                        border: 1px solid rgba(0, 212, 255, 0.3);
-                        display: flex; align-items: center; justify-content: center;
-                        font-size: 1.2rem; flex-shrink: 0;">
-                        💼
-                    </div>
-                    <h3 class="design-card-title" style="margin-bottom: 0;">LinkedIn</h3>
-                </div>
-                <p class="design-card-text">
-                    Retrouvez-moi sur LinkedIn pour suivre mon actualité professionnelle 
-                    et découvrir mes projets en cours.
-                </p>
-                <p class="design-card-text" style="margin-top: 12px;">
-                    <a href="https://www.linkedin.com/in/nilshamitouche" target="_blank" style="color: var(--primary); text-decoration: none; border-bottom: 1px solid var(--primary);">
-                        Voir mon profil LinkedIn →
-                    </a>
-                </p>
-            </div>
-
-            <!-- Card GitHub -->
-            <div class="design-card">
-                <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                    <div style="
-                        width: 40px; height: 40px; border-radius: 10px;
-                        background: rgba(0, 212, 255, 0.1);
-                        border: 1px solid rgba(0, 212, 255, 0.3);
-                        display: flex; align-items: center; justify-content: center;
-                        font-size: 1.2rem; flex-shrink: 0;">
-                        💻
-                    </div>
-                    <h3 class="design-card-title" style="margin-bottom: 0;">GitHub</h3>
-                </div>
-                <p class="design-card-text">
-                    Consultez mes projets open source et contributions sur GitHub 
-                    pour voir mes compétences techniques en action.
-                </p>
-                <p class="design-card-text" style="margin-top: 12px;">
-                    <a href="https://github.com/votre-profil" target="_blank" style="color: var(--primary); text-decoration: none; border-bottom: 1px solid var(--primary);">
-                        Voir mon GitHub →
-                    </a>
-                </p>
-            </div>
-
-        </div>
-
-        <!-- Formulaire de contact (optionnel) -->
-        <section style="margin-top: 50px;">
-            <h2 class="section-title">Envoyez-moi un message</h2>
-            <p class="section-intro" style="margin-bottom: 35px;">
-                Remplissez le formulaire ci-dessous et je vous répondrai dès que possible.
-            </p>
-
-            <div class="flux-info-box">
-                <form style="display: flex; flex-direction: column; gap: 20px;">
-                    <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-                        <input type="text" placeholder="Nom" required style="
-                            flex: 1;
-                            min-width: 250px;
-                            padding: 15px 20px;
-                            background: rgba(0, 212, 255, 0.05);
-                            border: 1px solid rgba(0, 212, 255, 0.3);
-                            border-radius: 10px;
-                            color: var(--text);
-                            font-family: 'Inter', sans-serif;
-                            font-size: 0.95rem;
-                            transition: all 0.3s ease;">
-                        <input type="email" placeholder="Email" required style="
-                            flex: 1;
-                            min-width: 250px;
-                            padding: 15px 20px;
-                            background: rgba(0, 212, 255, 0.05);
-                            border: 1px solid rgba(0, 212, 255, 0.3);
-                            border-radius: 10px;
-                            color: var(--text);
-                            font-family: 'Inter', sans-serif;
-                            font-size: 0.95rem;
-                            transition: all 0.3s ease;">
-                    </div>
-                    <input type="text" placeholder="Sujet" required style="
-                        padding: 15px 20px;
-                        background: rgba(0, 212, 255, 0.05);
-                        border: 1px solid rgba(0, 212, 255, 0.3);
-                        border-radius: 10px;
-                        color: var(--text);
-                        font-family: 'Inter', sans-serif;
-                        font-size: 0.95rem;
-                        transition: all 0.3s ease;">
-                    <textarea placeholder="Votre message" rows="6" required style="
-                        padding: 15px 20px;
-                        background: rgba(0, 212, 255, 0.05);
-                        border: 1px solid rgba(0, 212, 255, 0.3);
-                        border-radius: 10px;
-                        color: var(--text);
-                        font-family: 'Inter', sans-serif;
-                        font-size: 0.95rem;
-                        resize: vertical;
-                        transition: all 0.3s ease;"></textarea>
-                    <button type="submit" style="
-                        padding: 15px 40px;
-                        background: linear-gradient(135deg, var(--primary), var(--secondary));
-                        border: none;
-                        border-radius: 10px;
-                        color: var(--text);
-                        font-family: 'Montserrat', sans-serif;
-                        font-weight: 700;
-                        font-size: 0.9rem;
-                        text-transform: uppercase;
-                        letter-spacing: 2px;
-                        cursor: pointer;
-                        transition: all 0.3s ease;
-                        align-self: flex-start;">
-                        Envoyer →
-                    </button>
-                </form>
-            </div>
+                <label>Sujet<input type="text" name="sujet" required></label>
+                <label>Message<textarea name="message" rows="6" required></textarea></label>
+                <button type="submit" class="btn">Préparer l'e-mail</button>
+                <p class="form-note">Le bouton ouvre votre messagerie avec le message déjà rempli : il ne reste qu'à l'envoyer.</p>
+            </form>
         </section>
+    </main>
 
-    </div>
+    <footer class="site-footer">
+        <span>Nils Hamitouche, BTS SIO option SISR, session 2025-2027</span>
+        <a href="mailto:nils.hamitouche@gmail.com">nils.hamitouche@gmail.com</a>
+    </footer>
 
-    <canvas id="canvas-particles"></canvas>
     <script src="js/script.js"></script>
-
-    <!-- Hover effects sur les inputs -->
-    <script>
-        // Hover sur les inputs
-        document.querySelectorAll('input, textarea').forEach(input => {
-            input.addEventListener('focus', () => {
-                input.style.borderColor = 'rgba(0, 212, 255, 0.7)';
-                input.style.background = 'rgba(0, 212, 255, 0.08)';
-            });
-            input.addEventListener('blur', () => {
-                input.style.borderColor = 'rgba(0, 212, 255, 0.3)';
-                input.style.background = 'rgba(0, 212, 255, 0.05)';
-            });
-        });
-
-        // Hover sur le bouton
-        const btn = document.querySelector('button[type="submit"]');
-        btn.addEventListener('mouseenter', () => {
-            btn.style.transform = 'translateY(-2px)';
-            btn.style.boxShadow = '0 10px 30px rgba(0, 212, 255, 0.3)';
-        });
-        btn.addEventListener('mouseleave', () => {
-            btn.style.transform = 'translateY(0)';
-            btn.style.boxShadow = 'none';
-        });
-    </script>
-
 </body>
 </html>
