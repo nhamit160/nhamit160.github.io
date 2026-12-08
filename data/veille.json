@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-07T08:02:00+00:00",
+  "updated": "2026-12-08T01:56:57+00:00",
   "items": [
+    {
+      "title": "What CrowdStrike’s Zscaler acquisition means for MSPs",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWZXWEE3bGFXTmF2clFGQ0ltRS1YVWJSd243Zi15c0pfRTlNbFIwNDJKa2J2UlAzMGVMbGstMzJpMVIwMHdLaWRNTEhNbnZoY0NEd3BwNVgzZ19BQ0dzaEVOVEt0X0FlREdmb2lmdjk2U0d5eG56S3lqaC1SSE50cDltYnNscmluTDU0Wg?oc=5",
+      "source": "ChannelE2E",
+      "date": "2026-12-07T19:17:18+00:00",
+      "summary": ""
+    },
     {
       "title": "AIKIDO SECURITY lève 342 millions d'euros : comment Gand a vu grandir un champion européen de la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU0RWUnJtMUpuMTdfVEY0UFpPSUVBSzRPSzFxc1BmMWp6a3pqRWs4TVVRWXNCUm9RWS0tQzdUQTlmSFQzUHZiQmVhaW9TYnpuZnlJbkw3elVOQmgzTU1SMFdaZ2tOUHJNb1poT3lLMXdDRGxucVVPalJQcGJrTXBVblN2ZXJRSE93SFlrSFpKQTYyYUp3b1kxNUpKS3d5LUlldTZ2dGE1bUhWckZoblRfVWdmSkxFODVLUzJtYzkxUF9ZSVNxQUpReUVSWERsVzlmNmxoTXg1WHFHZXc?oc=5",
@@ -37,6 +44,13 @@
       "summary": ""
     },
     {
+      "title": "CrowdStrike rachète Zscaler pour 44 milliards de dollars",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOck1PMGtGVU9CLWYzUHFhWHlDeFptU2UzYnc3YWNWSHlzYjJrVGlsVFlOLVB5WVFhNXJtZ1JiM3lTR0xVdXhiSHp4UGIxMlZzMmp5cnROMWcxYkRRMTFuMlFWU0xYbU1aemw2RnV5TjRfUlZmUk13Mkhma01uNldNbk4ycm9uM00wZWF5VFF1ZEU2Vk1yZG1QclliR3U3OE02QmU1cV9Camd6UWNvNnfSAbMBQVVfeXFMTlRNZFhyV29OQjUtNnBEV1pZaUV4NHZoRTdwUnNSQXVUVXVNZXY2bEJnNGJHdUZiZ0ZpdTdQcm1yRFRjVk5KSTlwTjU1clk3cjhUa2JvYWdlQ3ZVX2JCbm9CLWJkOGRkdXAxVkplVmVpcW9abGlxOFRLTm1OR29ILUJxQ1d4Z29tbGVxT3NPRTNaTFMycVh5VXdvc0NFUEdDOUM4TEJVZFpRa3lUdXN2UGZnWE0?oc=5",
+      "source": "Génération NT",
+      "date": "2026-11-28T11:10:01+00:00",
+      "summary": ""
+    },
+    {
       "title": "L’accord CrowdStrike-Zscaler à 44 milliards fait de lui le leader du zero trust",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTlhlWUtNZlhhaGowcFljel82SlEzRXNzRE8wbGJCNzBxS3YtTXN1RUUxSDR4cHU5cFA3eXdlZWVrSDVSWFlSSUNZMExwdUJ6bXh4UmZhb0hlUDM1MzJYRHQ1RFlMQmsyTFZaNzdxX1N6YVVsZmh6RmNzZXNHQ1hYdVZRajc5Nkp3OUcwaWhNNk9DQXdpY1JLWjBxRDFnRER6Y1BlU0txTVV5SEZFN3pfandTb2FCRGFFLXJMN2lnNHA1OHE5UEdpbEhySkktUQ?oc=5",
       "source": "Investing.com France",
@@ -54,7 +68,7 @@
       "title": "CrowdStrike buys missing network security piece in $43.9B Zscaler deal",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEY3OWNUN3RCbXJfTTRNSkxIQnZnS1dnSVQ2cndMVDh0MzR0M0tKbnZFc3hyVlAyejZmZVZwalNqWi11cHgwcld2LTNfcE1iaG9TcTZiVzRHcEYtQW1IZjJodXZ6MTVkdXRnUDFfZ29ZXzI1aWZoS19DMmh2a3hFZXBrUnFhWEE2UHRjZTJaZlAxbHlxai1EeUwtNUo1ZHA2akNlaTNHeUI3TzViODVucXRuWi0ydUE?oc=5",
       "source": "CSO Online",
-      "date": "2026-11-23T12:01:36+00:00",
+      "date": "2026-11-23T08:00:00+00:00",
       "summary": ""
     },
     {
@@ -62,13 +76,6 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzlhQkVHWVgtVTlzVlJnaHJWOVEyTlowTjVObUxpMkJCRUZVREgxODBRZS1KdmtMbGoxSmRhT0VWeXRiV01hWEs1ZzVFalYxRkRFajdlLUdRTU92Wi03b2hvVTRCRnlzN0FTTmY5TU5SMEx0YVp5ODkxS05GZ2hDWXlyb2VGS0RVUk4tdnMwanNkYmFkakRsYW9mRmJEV0YzazhB?oc=5",
       "source": "Pasquale Pillitteri",
       "date": "2026-11-21T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "La Maison-Blanche renforce le zero trust avec une nouvelle stratégie de cybersécurité",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2hmeUUzUE5odm5Sd0lKcWxuamxMR0xfOU03Y2pkeTIxSy1aVVV4ZElSV0pXSHpRcXI1WlJZaVJPcXhISUdqYmVQUDgtM3kwRlk3aHBQQzhpX0dickVZR0Q0LU95ODJYWnYzeDJORGFwdkdVS1FINnNRZHdPN0Z5ZERicUliQnpkVlJ1czVrYXdBLWo0VFByZlJVUHo0ci1JYXV4UWxOWUluT3BIVlp5QUdITjlKdjFrbFpGMlhJNlBvbGVRZlZoZ1FR?oc=5",
-      "source": "eSecurity Planet",
-      "date": "2026-11-17T08:00:00+00:00",
       "summary": ""
     },
     {
@@ -86,24 +93,17 @@
       "summary": ""
     },
     {
-      "title": "Best secure remote access solutions in 2026",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MYWtIQ0gwbHJDQ0MtNlBubHoybWM2RGxBTjZlcHNDMVFRVzJ3NFNKWmZ6ZkE1REYxWS1JR1FvQzhyTmdDdnYzRFlLUUZHVFhRWWhreC1GZGZCcmtnTmtJMVhjVmk0VlVwQ0ZmNng1U3dRT2E5YmJXdldaX2Y?oc=5",
+      "title": "Top zero trust vendors compared for mid-market companies",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOXzU4cDY2RFZHam1PbU1ZdHZvQVlhdmt2cWRBZUhDMHpmOGhoaW9tVm5pQzJHeUdnR2czWVU5a2VpQW5PNWgxWlNDTW1EQmdFZlUzei1qR3pPbS1NRG5mWUVfWG5OVVRUS0dGcl9XSVpvSkVad2QxdS1qOFZDbC1yV2hKUHc3RXc?oc=5",
       "source": "Cybernews",
       "date": "2026-11-16T08:00:00+00:00",
       "summary": ""
     },
     {
-      "title": "Shane Barney : « L'IA automatise les cyberattaques »",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2JJMmZxUVRLal9PLTVoclFQcjNXUjJXTktrZkpYendWUUNVdDBuRFhsQ2JQakJnSUZWQ0lBcTNNdUpKN0c1WjBSRWkydmNwVFZtdXJpVHowT0w5b3c0aWdnWTRGYjF2SjZnXzEtY3pLVWNrVEFHUXZRNGlTbDRjbFRZbzA4UFV3bGFrT0lJWk04OEc3RF9ReWhJY3JKMWdSTGx0RXZfVTJBNkNZbG4wSQ?oc=5",
-      "source": "Presse Agence",
-      "date": "2026-11-16T00:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "10 SASE certifications to validate converged network and security skills",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0hQNGVBVk9NdGVkc1BPWldQWmpHYjhnQ2g1RjZxaXk0aGNTdjNmd3Z5TlBFa2haZEhtekc1ZjNPWW9MYTR0RnFuTGZvOFZaQ0lXOEQwcUlkTzRpcWtnb2JtcEFadFVKWS1OTzNvTE83MWk1TzJfYUVYRVVqa3dfeHF2eXZOUkFhZjNXU2pIMld6YVhtVkdQSTZLWmJUZVhrU3VmRlV0WTJkTkVfY3lKRUU2c21JLU52R0JWQkZB?oc=5",
-      "source": "Network World",
-      "date": "2026-11-13T08:00:00+00:00",
+      "title": "Best secure remote access solutions in 2026",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MYWtIQ0gwbHJDQ0MtNlBubHoybWM2RGxBTjZlcHNDMVFRVzJ3NFNKWmZ6ZkE1REYxWS1JR1FvQzhyTmdDdnYzRFlLUUZHVFhRWWhreC1GZGZCcmtnTmtJMVhjVmk0VlVwQ0ZmNng1U3dRT2E5YmJXdldaX2Y?oc=5",
+      "source": "Cybernews",
+      "date": "2026-11-16T08:00:00+00:00",
       "summary": ""
     }
   ]
