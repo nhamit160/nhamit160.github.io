@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-09T11:14:44+00:00",
+  "updated": "2026-12-10T02:57:46+00:00",
   "items": [
     {
       "title": "Vivo implements zero-trust cybersecurity for Piracanjuba Group",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYUQtV1NoMVpGWGxYZWVhZ0ZYTVREU2VpcXJBa2NVNi05SVhRVXA5akR0V19Fa2ZEWTl1bVNWbXM4bk9VNG5OLUswVDNwNnc5dk9ZNGZlb1p2RERrZlRQVWxjNFRMb19YRjEzRzJyOTJmMlNtRllXMEFaRWc4NmhUbUFtV21wS1FIVVJGYTNmay1fc0VWUFZSOVBkeTZfTEhFdzl0bjFnS1I?oc=5",
       "source": "Telecompaper",
-      "date": "2026-12-09T10:06:50+00:00",
+      "date": "2026-12-09T10:08:39+00:00",
       "summary": ""
     },
     {
@@ -23,6 +23,13 @@
       "summary": ""
     },
     {
+      "title": "AIKIDO SECURITY lève 342 millions d'euros : comment Gand a vu grandir un champion européen de la cybersécurité",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQU0RWUnJtMUpuMTdfVEY0UFpPSUVBSzRPSzFxc1BmMWp6a3pqRWs4TVVRWXNCUm9RWS0tQzdUQTlmSFQzUHZiQmVhaW9TYnpuZnlJbkw3elVOQmgzTU1SMFdaZ2tOUHJNb1poT3lLMXdDRGxucVVPalJQcGJrTXBVblN2ZXJRSE93SFlrSFpKQTYyYUp3b1kxNUpKS3d5LUlldTZ2dGE1bUhWckZoblRfVWdmSkxFODVLUzJtYzkxUF9ZSVNxQUpReUVSWERsVzlmNmxoTXg1WHFHZXc?oc=5",
+      "source": "FrenchWeb.fr",
+      "date": "2026-12-04T08:41:15+00:00",
+      "summary": ""
+    },
+    {
       "title": "KX NexG consortium wins Zero Trust award — NBNTV Global",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzTk9CVVMzWnBVRnlxS2I1X2k0YjFVZEFWbl8yZmhoUVJzZU4yLWkyeGtlMnNwSEVzUGRHZ1hTcFNBbzhRZTEtcGlaOTQ3aDBJZC1lczhWU2xRaFJYV2JFNWJpVVZfcFhpVnJiRjZrTQ?oc=5",
       "source": "내외경제TV",
@@ -34,13 +41,6 @@
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb2lTRVF1ZHo2RnRoM0QtQl8tUEdSQ0NFc3JGNVVYQU1MZ0owWVp5RXN5UVJyTjVxX0JiN1NxN0t2SDdiRlB4dDQxTjhNMXBzc3VVQVpOWDg1NnVZaVVBc2l0NFk1RmFDRndSS3VKeFBPeGdzRlpidHd3WXhPXzl4YzJiLUdtX3U2YjhWakpOMDhrNkVQekMxRW9ha0lVUzZISHpsRnJsaDZ4d1RqbkZJazM3QkY2Vk1GdFNDM01WQ0Q0dmNwVFVlaDhLcFZHdUt1cHRKdEM2NXRpQWxsVWdz?oc=5",
       "source": "FrenchWeb.fr",
       "date": "2026-12-03T05:34:47+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Zscaler, Inc. intègre NVIDIA Nemotron 3.5 ASR à la plateforme Zscaler Zero Trust Exchange",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN1lSTmg4UE91LVRVbFhjbGNXSWhjV1VkVXlFMlRfbl9QcUFneFFZZzN4RXdsTmVpZDNMR0Q2ZFNPdTJaMTEzMUp4NG1GcU81cUVrOUV5aEFFYVIyb0RlQTNuRXNZQWJ6SU9ZRXRhUm9Vb2FER0pOc2FzeVRodGNsYm1WZ3ZZUXRDbjJ5OTZYUHpOR21yTGhDeG85alFnX0s0V3JmQVM5WTUxaEtZZ0FXcXBTX1pVYy05cko2cWNWMmRoSkkxd29ZV2lxUXdaSk1sWmJxelBKUFJMR2NVWXROLQ?oc=5",
-      "source": "Zonebourse Suisse",
-      "date": "2026-12-01T13:00:00+00:00",
       "summary": ""
     },
     {
@@ -58,24 +58,10 @@
       "summary": ""
     },
     {
-      "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
-      "link": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
-      "source": "Dark Reading",
-      "date": "2026-11-23T21:21:42+00:00",
-      "summary": "CrowdStrike's $44 billion acquisition of Zscaler would unite endpoint protection and zero-trust network security to obtain greater control over AI agents."
-    },
-    {
       "title": "CrowdStrike buys missing network security piece in $43.9B Zscaler deal",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEY3OWNUN3RCbXJfTTRNSkxIQnZnS1dnSVQ2cndMVDh0MzR0M0tKbnZFc3hyVlAyejZmZVZwalNqWi11cHgwcld2LTNfcE1iaG9TcTZiVzRHcEYtQW1IZjJodXZ6MTVkdXRnUDFfZ29ZXzI1aWZoS19DMmh2a3hFZXBrUnFhWEE2UHRjZTJaZlAxbHlxai1EeUwtNUo1ZHA2akNlaTNHeUI3TzViODVucXRuWi0ydUE?oc=5",
       "source": "CSO Online",
       "date": "2026-11-23T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "CrowdStrike négocierait le rachat de Zscaler (32 milliards)",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzlhQkVHWVgtVTlzVlJnaHJWOVEyTlowTjVObUxpMkJCRUZVREgxODBRZS1KdmtMbGoxSmRhT0VWeXRiV01hWEs1ZzVFalYxRkRFajdlLUdRTU92Wi03b2hvVTRCRnlzN0FTTmY5TU5SMEx0YVp5ODkxS05GZ2hDWXlyb2VGS0RVUk4tdnMwanNkYmFkakRsYW9mRmJEV0YzazhB?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-11-21T08:00:00+00:00",
       "summary": ""
     },
     {
@@ -104,6 +90,20 @@
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MYWtIQ0gwbHJDQ0MtNlBubHoybWM2RGxBTjZlcHNDMVFRVzJ3NFNKWmZ6ZkE1REYxWS1JR1FvQzhyTmdDdnYzRFlLUUZHVFhRWWhreC1GZGZCcmtnTmtJMVhjVmk0VlVwQ0ZmNng1U3dRT2E5YmJXdldaX2Y?oc=5",
       "source": "Cybernews",
       "date": "2026-11-16T08:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Shane Barney : « L'IA automatise les cyberattaques »",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2JJMmZxUVRLal9PLTVoclFQcjNXUjJXTktrZkpYendWUUNVdDBuRFhsQ2JQakJnSUZWQ0lBcTNNdUpKN0c1WjBSRWkydmNwVFZtdXJpVHowT0w5b3c0aWdnWTRGYjF2SjZnXzEtY3pLVWNrVEFHUXZRNGlTbDRjbFRZbzA4UFV3bGFrT0lJWk04OEc3RF9ReWhJY3JKMWdSTGx0RXZfVTJBNkNZbG4wSQ?oc=5",
+      "source": "Presse Agence",
+      "date": "2026-11-16T00:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Secure your Financial Institution with Direct-Routed Zero Trust Network Access",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNV2tYM09GVkFfd1IxNWVRbjZfbWtPbThHTXByemQwMFRCd19XQ3Vtb1BuYUl5WXpvemd1enVzRFhxNHdmekdHUkliUnBGNE1zT1RYMVkwdUhYU3BMVDVReUZ6ZlJURUwwUWF3S2xnbWhTTlN6RDBwUjlQZHR6RUdpdU5xS2syS3ZhUWFWRW5tWlpsek80NzA3NXJ1Y3BWNnlDemJhZHJMUEdMUFpfRDVjYm94ZkY0dENvZUtWRXJhVUd6TnpnQk5UMmlpVFBIb1M0NkZYWlN1R0JMUVBYamdVNEd1emw1Zm1GZHVDVVUyWTQ4bzRpUFBGQUNtMWZJWHlCcER4RmIwZHp1eE1qQVFnanowdFZrdGktLWVXaDFlU0lQU3Bt?oc=5",
+      "source": "AppGate",
+      "date": "2026-11-15T03:16:40+00:00",
       "summary": ""
     }
   ]
