@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-10T02:57:46+00:00",
+  "updated": "2026-12-10T22:35:04+00:00",
   "items": [
+    {
+      "title": "Survey Surfaces Limited Zero-Trust Adoption Heading Into Agentic AI Era",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb2s3WjNBRDdNQVYyQl8zYzNhdVhxSmxaXzhnMzBUaGxkYWhlRUpZTkxaTmpSTFUtTkVBX3JYMnZHQkZtQ3pmTWhfSl9wNVl4NEFZRTJ0UjlEN3ZjTWRhUlRZemk5TzU1MHBNRzliRlVKWGJzTlJ0UXprZXFqVkxjUUI5a2R6d25RRDZVVjVsVjdndUFDckNkWWlPX2daaHNXaUZLU1o3Qlg5Ymk4MG8w?oc=5",
+      "source": "Security Boulevard",
+      "date": "2026-12-10T14:57:44+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Zero Trust Stops at Login for More Than Half of ZTNA Adopters, Versa Survey Finds",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDFjbG9iRGRQTHcwZkFJTFZnVkVoeGhmQ3VScE9fWFBlRDhkQTlhN050clZsSHd4MXF2YTd0SmdZVHVCTWljdm5xb0trTUU2cVkzeHFIWUJ0X2FUOWxaWmtsaFlWeFNpQXF0N1ZPQ0ozeTFiTjduSlVvTWpuazQ1RzQwS2ltR1FhRk5Kc0FON3cwM0Q5bnpLTFVOUXczS3VEZHEybGpXZ3pjdVVWYkNOTE95dG1haVpqNVY0eVpJOXppRV8yM2x2QmhSQkc0aFNWbUdJ?oc=5",
+      "source": "Business Wire",
+      "date": "2026-12-10T14:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "title": "2026 State of AI Agents in Security and Network Operations",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOEh5X1RFekRmQVhDbzdTb1hPZ0o3R203dUxKd1hWd09OOEhueWdlaGVOWXR1UnNJSzRjX3pDODh6eW05Q1pjT09qS1lhWWVSc2dscThKVTFOUHZhTnFNWV9QWHhlUm5EUVIxMl9GQ2NKcUNfQ3dmTzdOLU5iSlIwZ2ZlSWxUc2xfTDU2SmJYaW5ib1pETWpTNXA5eWVqRC1PMGZpTE9ReDRGOWp4N3hz?oc=5",
+      "source": "Cybersecurity Insiders",
+      "date": "2026-12-10T13:30:58+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+      "link": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+      "source": "SecurityWeek",
+      "date": "2026-12-10T10:00:00+00:00",
+      "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek ."
+    },
+    {
+      "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZWtRNEgxRE1SSy16SE9xTnVtTENodWJoN3Rid0hVX0ZHUkIzVkQwT0hXOXdOUjVSRUl1YnM4cHNRXzdWZzdSZTFMVkpkMXR0UWRHR1lQRTF0N2RGWWZLakp1V1FZNHlFSDIyZTNMdjlkX2tpVk1fRWFZby1QMmJXdEZZSVlYVUxkbmJtbmZjSmF1ckhkbGpPU0VMajJOQ1lwUGJFdnBfaUxRTzYzSy1rMHhRZlVfVFk1Z19IbjYzejNIcEdtUWVBRHMyUXViTEk4UW1UMkNSLUNkbjZ2aldtUjJxWjhoRTdhYzI1Tw?oc=5",
+      "source": "ZDNET",
+      "date": "2026-12-10T09:41:13+00:00",
+      "summary": ""
+    },
     {
       "title": "Vivo implements zero-trust cybersecurity for Piracanjuba Group",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYUQtV1NoMVpGWGxYZWVhZ0ZYTVREU2VpcXJBa2NVNi05SVhRVXA5akR0V19Fa2ZEWTl1bVNWbXM4bk9VNG5OLUswVDNwNnc5dk9ZNGZlb1p2RERrZlRQVWxjNFRMb19YRjEzRzJyOTJmMlNtRllXMEFaRWc4NmhUbUFtV21wS1FIVVJGYTNmay1fc0VWUFZSOVBkeTZfTEhFdzl0bjFnS1I?oc=5",
@@ -30,13 +65,6 @@
       "summary": ""
     },
     {
-      "title": "KX NexG consortium wins Zero Trust award — NBNTV Global",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzTk9CVVMzWnBVRnlxS2I1X2k0YjFVZEFWbl8yZmhoUVJzZU4yLWkyeGtlMnNwSEVzUGRHZ1hTcFNBbzhRZTEtcGlaOTQ3aDBJZC1lczhWU2xRaFJYV2JFNWJpVVZfcFhpVnJiRjZrTQ?oc=5",
-      "source": "내외경제TV",
-      "date": "2026-12-03T09:08:59+00:00",
-      "summary": ""
-    },
-    {
       "title": "Cryptographie post-quantique : la NSA alerte sur les données que l’on peut voler aujourd’hui et déchiffrer demain",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb2lTRVF1ZHo2RnRoM0QtQl8tUEdSQ0NFc3JGNVVYQU1MZ0owWVp5RXN5UVJyTjVxX0JiN1NxN0t2SDdiRlB4dDQxTjhNMXBzc3VVQVpOWDg1NnVZaVVBc2l0NFk1RmFDRndSS3VKeFBPeGdzRlpidHd3WXhPXzl4YzJiLUdtX3U2YjhWakpOMDhrNkVQekMxRW9ha0lVUzZISHpsRnJsaDZ4d1RqbkZJazM3QkY2Vk1GdFNDM01WQ0Q0dmNwVFVlaDhLcFZHdUt1cHRKdEM2NXRpQWxsVWdz?oc=5",
       "source": "FrenchWeb.fr",
@@ -44,10 +72,10 @@
       "summary": ""
     },
     {
-      "title": "CrowdStrike rachète Zscaler pour 44 milliards de dollars",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOck1PMGtGVU9CLWYzUHFhWHlDeFptU2UzYnc3YWNWSHlzYjJrVGlsVFlOLVB5WVFhNXJtZ1JiM3lTR0xVdXhiSHp4UGIxMlZzMmp5cnROMWcxYkRRMTFuMlFWU0xYbU1aemw2RnV5TjRfUlZmUk13Mkhma01uNldNbk4ycm9uM00wZWF5VFF1ZEU2Vk1yZG1QclliR3U3OE02QmU1cV9Camd6UWNvNnfSAbMBQVVfeXFMTlRNZFhyV29OQjUtNnBEV1pZaUV4NHZoRTdwUnNSQXVUVXVNZXY2bEJnNGJHdUZiZ0ZpdTdQcm1yRFRjVk5KSTlwTjU1clk3cjhUa2JvYWdlQ3ZVX2JCbm9CLWJkOGRkdXAxVkplVmVpcW9abGlxOFRLTm1OR29ILUJxQ1d4Z29tbGVxT3NPRTNaTFMycVh5VXdvc0NFUEdDOUM4TEJVZFpRa3lUdXN2UGZnWE0?oc=5",
-      "source": "Génération NT",
-      "date": "2026-11-28T08:00:00+00:00",
+      "title": "CrowdStrike mise 43,9 milliards de dollars sur Zscaler pour étendre Falcon au réseau",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEo2dW5VNDk4Z1lIV1ZuSEtWUHZRZVBIM1ZHUjd5dmUteVA3QzR6aHNITkVyWElxY3U5OVJxY3BBUVRSYndudWdwOVE3Zkw4YnY2S1EwWk1sVmVmMUhZYm5OaUdhZkZCdGt4SVBwanZFOGNDdXRDeEgyaWw0THF5R1Z3ZU1UR0pLNXZRV1JHM0hzOE5sSTNTUjVOOTNENFJNeXJMSkFCS1p6QzRWaWpncThsd2J4b05fUXU4?oc=5",
+      "source": "ITforBusiness.fr",
+      "date": "2026-11-24T08:00:00+00:00",
       "summary": ""
     },
     {
@@ -65,45 +93,17 @@
       "summary": ""
     },
     {
+      "title": "CrowdStrike négocierait le rachat de Zscaler (32 milliards)",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzlhQkVHWVgtVTlzVlJnaHJWOVEyTlowTjVObUxpMkJCRUZVREgxODBRZS1KdmtMbGoxSmRhT0VWeXRiV01hWEs1ZzVFalYxRkRFajdlLUdRTU92Wi03b2hvVTRCRnlzN0FTTmY5TU5SMEx0YVp5ODkxS05GZ2hDWXlyb2VGS0RVUk4tdnMwanNkYmFkakRsYW9mRmJEV0YzazhB?oc=5",
+      "source": "Pasquale Pillitteri",
+      "date": "2026-11-21T08:00:00+00:00",
+      "summary": ""
+    },
+    {
       "title": "Anthony Braye (Le Point) : « Aujourd’hui, 100 % de nos flux d’administration passent par le bastion »",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM3kwb2tGaHFIWXpSZzREbkNUU21odFJnamF5d2phMWpMRlQtQS10OTlLUW5PbjI4dWo4RG02V093aVFWWHRkZG56UWx3SVl1cU54OWgtQ3BWZWplRVQ0bXFqQUZXZHZQemJ6ZGRFN1NqZEE0Tnl4WlJVZDlYMTR6ekRHMkstZGhZ?oc=5",
       "source": "ITforBusiness.fr",
       "date": "2026-11-17T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "AppGate Launches Optimizer to Reduce Over-Provisioned Access Without Disrupting Users",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQzZqRU1fRk5IUFY5dUlZdFZEd0lXeHpxc2FtNG5YXzIxYkFJc2hvbVp1cTdlMWt3OWpTcHRPU1ZEM1djVkIwekNadERUdlN0MU5RbVNVdmlpSy1udDB3dlB1QS1GWWxPQzMwbUlNVXh4aXNlUk14MEZ3TzJqSkMwaVBKQVVtRHZ0OW85WndCYU1UOHdXUW90Rzdvc0owc2F3b01keURUT2Y5LVM4Q0xhWkFFclByUTEtUDNGLTZiWTJWd2FoNHFvemFmQVkyZmhuS3NOdG01UWZ0Zw?oc=5",
-      "source": "Business Wire",
-      "date": "2026-11-17T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Top zero trust vendors compared for mid-market companies",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOXzU4cDY2RFZHam1PbU1ZdHZvQVlhdmt2cWRBZUhDMHpmOGhoaW9tVm5pQzJHeUdnR2czWVU5a2VpQW5PNWgxWlNDTW1EQmdFZlUzei1qR3pPbS1NRG5mWUVfWG5OVVRUS0dGcl9XSVpvSkVad2QxdS1qOFZDbC1yV2hKUHc3RXc?oc=5",
-      "source": "Cybernews",
-      "date": "2026-11-16T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Best secure remote access solutions in 2026",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MYWtIQ0gwbHJDQ0MtNlBubHoybWM2RGxBTjZlcHNDMVFRVzJ3NFNKWmZ6ZkE1REYxWS1JR1FvQzhyTmdDdnYzRFlLUUZHVFhRWWhreC1GZGZCcmtnTmtJMVhjVmk0VlVwQ0ZmNng1U3dRT2E5YmJXdldaX2Y?oc=5",
-      "source": "Cybernews",
-      "date": "2026-11-16T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Shane Barney : « L'IA automatise les cyberattaques »",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2JJMmZxUVRLal9PLTVoclFQcjNXUjJXTktrZkpYendWUUNVdDBuRFhsQ2JQakJnSUZWQ0lBcTNNdUpKN0c1WjBSRWkydmNwVFZtdXJpVHowT0w5b3c0aWdnWTRGYjF2SjZnXzEtY3pLVWNrVEFHUXZRNGlTbDRjbFRZbzA4UFV3bGFrT0lJWk04OEc3RF9ReWhJY3JKMWdSTGx0RXZfVTJBNkNZbG4wSQ?oc=5",
-      "source": "Presse Agence",
-      "date": "2026-11-16T00:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Secure your Financial Institution with Direct-Routed Zero Trust Network Access",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNV2tYM09GVkFfd1IxNWVRbjZfbWtPbThHTXByemQwMFRCd19XQ3Vtb1BuYUl5WXpvemd1enVzRFhxNHdmekdHUkliUnBGNE1zT1RYMVkwdUhYU3BMVDVReUZ6ZlJURUwwUWF3S2xnbWhTTlN6RDBwUjlQZHR6RUdpdU5xS2syS3ZhUWFWRW5tWlpsek80NzA3NXJ1Y3BWNnlDemJhZHJMUEdMUFpfRDVjYm94ZkY0dENvZUtWRXJhVUd6TnpnQk5UMmlpVFBIb1M0NkZYWlN1R0JMUVBYamdVNEd1emw1Zm1GZHVDVVUyWTQ4bzRpUFBGQUNtMWZJWHlCcER4RmIwZHp1eE1qQVFnanowdFZrdGktLWVXaDFlU0lQU3Bt?oc=5",
-      "source": "AppGate",
-      "date": "2026-11-15T03:16:40+00:00",
       "summary": ""
     }
   ]
