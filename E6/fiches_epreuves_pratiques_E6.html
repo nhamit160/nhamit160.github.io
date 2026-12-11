@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&family=Red+Hat+Text:ital,wght@0,400;0,500;0,600;1,400&display=swap">
-    <link rel="stylesheet" href="../css/style.css?v=4">
+    <link rel="stylesheet" href="../css/style.css?v=5">
 </head>
 <body>
 <div class="shell">
@@ -54,10 +54,22 @@
                 Chaque projet illustre une situation professionnelle complète : de l'analyse du besoin
                 à la mise en production, en passant par la conception technique et la documentation.
             </p>
-            <ul class="doc-list">
-                <li><a href="../css/images/pdf/Fiches_situation_E6/Fiche_descriptive_infra_réseau_SwitchL3_SISR.pdf" target="_blank" rel="noopener"><span class="doc-ref">Projet 1</span><span class="doc-title">Projet infrastructure réseau 1</span><span class="doc-type">PDF</span><span class="doc-desc">Mise en place d'une infrastructure réseau avec segmentation VLAN sur un Switch Cisco Layer 3 ayant un accès à Internet.</span></a></li>
-                <li><a href="../css/images/pdf/Fiches_situation_E6/Fiche_descriptive_infra_Apache2_SISR.pdf" target="_blank" rel="noopener"><span class="doc-ref">Projet 2</span><span class="doc-title">Projet infrastructure réseau 2</span><span class="doc-type">PDF</span><span class="doc-desc">Déploiement d'un serveur Apache2 sur Proxmox avec virtualisation et configuration d'un environnement web dans l'infrastructure réseau.</span></a></li>
-            </ul>
+            <div class="tabs" role="tablist" aria-label="Projets E6">
+                <button type="button" role="tab" id="tab-actuels" aria-controls="panel-actuels" aria-selected="true">Projets présentés</button>
+                <button type="button" role="tab" id="tab-archives" aria-controls="panel-archives" aria-selected="false" tabindex="-1">Archives</button>
+            </div>
+            <div class="tab-panel" role="tabpanel" id="panel-actuels" aria-labelledby="tab-actuels">
+                <ul class="doc-list">
+                    <li><a href="../css/images/pdf/Fiches_situation_E6/Fiche_descriptive_infra_Apache2_SISR.pdf" target="_blank" rel="noopener"><span class="doc-ref">Projet 2</span><span class="doc-title">Serveur web Apache2 sur Proxmox</span><span class="doc-type">PDF</span><span class="doc-desc">Déploiement d'un serveur Apache2 sur Proxmox avec virtualisation et configuration d'un environnement web dans l'infrastructure réseau.</span></a></li>
+                    <li><a href="../css/images/pdf/Fiches_situation_E6/Fiche_descriptive_supervision_Zabbix_GLPI_SISR.pdf" target="_blank" rel="noopener"><span class="doc-ref">Projet 3</span><span class="doc-title">Supervision Zabbix et gestion des incidents GLPI</span><span class="doc-type">PDF</span><span class="doc-desc">Supervision des hôtes avec Zabbix et les agents Zabbix 2, création automatique de tickets dans GLPI par l'API et notification de l'équipe.</span></a></li>
+                </ul>
+            </div>
+            <div class="tab-panel" role="tabpanel" id="panel-archives" aria-labelledby="tab-archives">
+                <p class="muted tab-note">Projets réalisés précédemment, conservés pour référence. Ils ne font pas partie des réalisations présentées à l'épreuve.</p>
+                <ul class="doc-list">
+                    <li><a href="../css/images/pdf/Fiches_situation_E6/Fiche_descriptive_infra_réseau_SwitchL3_SISR.pdf" target="_blank" rel="noopener"><span class="doc-ref">Projet 1</span><span class="doc-title">Réseau local avec switch de niveau 3</span><span class="doc-type">PDF</span><span class="doc-desc">Mise en place d'une infrastructure réseau avec segmentation VLAN sur un Switch Cisco Layer 3 ayant un accès à Internet.</span></a></li>
+                </ul>
+            </div>
         </section>
     </main>
 
@@ -68,6 +80,6 @@
     </div>
 
 </div>
-<script src="../js/script.js?v=4"></script>
+<script src="../js/script.js?v=5"></script>
 </body>
 </html>

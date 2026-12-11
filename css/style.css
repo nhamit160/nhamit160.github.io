@@ -458,3 +458,17 @@ form.contact-form .btn { justify-self: start; }
 /* --- PETITS ESPACEMENTS -------------------------------------------------- */
 .spaced-y { margin: 20px 0 28px; }
 .closing { margin-top: 32px; max-width: var(--measure); }
+
+/* Onglets (page E6) */
+.tabs { display: flex; gap: 4px; border-bottom: 2px solid var(--beige-deep); margin-bottom: 22px; }
+.tabs [role="tab"] {
+    font: inherit; font-family: var(--display); font-weight: 600; font-size: 1rem;
+    color: var(--ink-soft); background: none; border: 0; cursor: pointer;
+    padding: 10px 18px; margin-bottom: -2px; border-bottom: 3px solid transparent;
+    border-radius: var(--radius) var(--radius) 0 0;
+}
+.tabs [role="tab"]:hover { color: var(--ink); background: var(--beige-soft); }
+.tabs [role="tab"][aria-selected="true"] { color: var(--teal); border-bottom-color: var(--amber); }
+.tabs [role="tab"]:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.tab-panel[hidden] { display: none; }
+.tab-note { margin-bottom: 14px; }

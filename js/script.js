@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initMenu();
     initContactForm();
     initNetwork();
+    initTabs();
     if (document.getElementById('feed-container')) loadFeed();
 });
 
@@ -236,4 +237,37 @@ function formatDate(iso, withTime) {
     const opts = { day: 'numeric', month: 'long', year: 'numeric' };
     if (withTime) Object.assign(opts, { hour: '2-digit', minute: '2-digit' });
     return d.toLocaleDateString('fr-FR', opts);
+}
+
+// Onglets accessibles : sans JS, tous les panneaux restent visibles.
+function initTabs() {
+    document.querySelectorAll('[role="tablist"]').forEach((list) => {
+        const tabs = Array.from(list.querySelectorAll('[role="tab"]'));
+        const select = (tab, focus) => {
+            tabs.forEach((t) => {
+                const on = t === tab;
+                t.setAttribute('aria-selected', on ? 'true' : 'false');
+                t.tabIndex = on ? 0 : -1;
+                const panel = document.getElementById(t.getAttribute('aria-controls'));
+                if (panel) panel.hidden = !on;
+            });
+            if (focus) tab.focus();
+        };
+        tabs.forEach((tab, i) => {
+            tab.addEventListener('click', () => {
+                select(tab, false);
+                history.replaceState(null, '', '#' + tab.id.replace('tab-', ''));
+            });
+            tab.addEventListener('keydown', (e) => {
+                let j = null;
+                if (e.key === 'ArrowRight') j = (i + 1) % tabs.length;
+                else if (e.key === 'ArrowLeft') j = (i - 1 + tabs.length) % tabs.length;
+                else if (e.key === 'Home') j = 0;
+                else if (e.key === 'End') j = tabs.length - 1;
+                if (j !== null) { e.preventDefault(); select(tabs[j], true); }
+            });
+        });
+        const fromHash = tabs.find((t) => '#' + t.id.replace('tab-', '') === location.hash);
+        select(fromHash || tabs.find((t) => t.getAttribute('aria-selected') === 'true') || tabs[0], false);
+    });
 }
