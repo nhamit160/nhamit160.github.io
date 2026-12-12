@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-11T14:59:47+00:00",
+  "updated": "2026-12-12T09:30:31+00:00",
   "items": [
-    {
-      "title": "世界のセキュアアクセスサービスエッジ（SASE）市場は、2025年に115億米ドルと評価され、2036年には1,141億3,000万米ドルに達すると予測されています",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKZEdKeWZ2cDhObXgtdDBlc25tUXhtcFFfMk5JUGdvUkVfd2tmcEEySm90OXJWSlZNWHdkamJzQUpOQ1dKamNKR3p1MERIdzZzT2NN?oc=5",
-      "source": "ドリームニュース",
-      "date": "2026-12-11T05:33:32+00:00",
-      "summary": ""
-    },
     {
       "title": "Survey Surfaces Limited Zero-Trust Adoption Heading Into Agentic AI Era",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb2s3WjNBRDdNQVYyQl8zYzNhdVhxSmxaXzhnMzBUaGxkYWhlRUpZTkxaTmpSTFUtTkVBX3JYMnZHQkZtQ3pmTWhfSl9wNVl4NEFZRTJ0UjlEN3ZjTWRhUlRZemk5TzU1MHBNRzliRlVKWGJzTlJ0UXprZXFqVkxjUUI5a2R6d25RRDZVVjVsVjdndUFDckNkWWlPX2daaHNXaUZLU1o3Qlg5Ymk4MG8w?oc=5",
@@ -72,6 +65,13 @@
       "summary": ""
     },
     {
+      "title": "KX NexG consortium wins Zero Trust award — NBNTV Global",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzTk9CVVMzWnBVRnlxS2I1X2k0YjFVZEFWbl8yZmhoUVJzZU4yLWkyeGtlMnNwSEVzUGRHZ1hTcFNBbzhRZTEtcGlaOTQ3aDBJZC1lczhWU2xRaFJYV2JFNWJpVVZfcFhpVnJiRjZrTQ?oc=5",
+      "source": "내외경제TV",
+      "date": "2026-12-03T09:08:59+00:00",
+      "summary": ""
+    },
+    {
       "title": "Cryptographie post-quantique : la NSA alerte sur les données que l’on peut voler aujourd’hui et déchiffrer demain",
       "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb2lTRVF1ZHo2RnRoM0QtQl8tUEdSQ0NFc3JGNVVYQU1MZ0owWVp5RXN5UVJyTjVxX0JiN1NxN0t2SDdiRlB4dDQxTjhNMXBzc3VVQVpOWDg1NnVZaVVBc2l0NFk1RmFDRndSS3VKeFBPeGdzRlpidHd3WXhPXzl4YzJiLUdtX3U2YjhWakpOMDhrNkVQekMxRW9ha0lVUzZISHpsRnJsaDZ4d1RqbkZJazM3QkY2Vk1GdFNDM01WQ0Q0dmNwVFVlaDhLcFZHdUt1cHRKdEM2NXRpQWxsVWdz?oc=5",
       "source": "FrenchWeb.fr",
@@ -86,6 +86,13 @@
       "summary": ""
     },
     {
+      "title": "CrowdStrike mise 43,9 milliards de dollars sur Zscaler pour étendre Falcon au réseau",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEo2dW5VNDk4Z1lIV1ZuSEtWUHZRZVBIM1ZHUjd5dmUteVA3QzR6aHNITkVyWElxY3U5OVJxY3BBUVRSYndudWdwOVE3Zkw4YnY2S1EwWk1sVmVmMUhZYm5OaUdhZkZCdGt4SVBwanZFOGNDdXRDeEgyaWw0THF5R1Z3ZU1UR0pLNXZRV1JHM0hzOE5sSTNTUjVOOTNENFJNeXJMSkFCS1p6QzRWaWpncThsd2J4b05fUXU4?oc=5",
+      "source": "ITforBusiness.fr",
+      "date": "2026-11-24T08:00:00+00:00",
+      "summary": ""
+    },
+    {
       "title": "L’accord CrowdStrike-Zscaler à 44 milliards fait de lui le leader du zero trust",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTlhlWUtNZlhhaGowcFljel82SlEzRXNzRE8wbGJCNzBxS3YtTXN1RUUxSDR4cHU5cFA3eXdlZWVrSDVSWFlSSUNZMExwdUJ6bXh4UmZhb0hlUDM1MzJYRHQ1RFlMQmsyTFZaNzdxX1N6YVVsZmh6RmNzZXNHQ1hYdVZRajc5Nkp3OUcwaWhNNk9DQXdpY1JLWjBxRDFnRER6Y1BlU0txTVV5SEZFN3pfandTb2FCRGFFLXJMN2lnNHA1OHE5UEdpbEhySkktUQ?oc=5",
       "source": "Investing.com France",
@@ -97,13 +104,6 @@
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEY3OWNUN3RCbXJfTTRNSkxIQnZnS1dnSVQ2cndMVDh0MzR0M0tKbnZFc3hyVlAyejZmZVZwalNqWi11cHgwcld2LTNfcE1iaG9TcTZiVzRHcEYtQW1IZjJodXZ6MTVkdXRnUDFfZ29ZXzI1aWZoS19DMmh2a3hFZXBrUnFhWEE2UHRjZTJaZlAxbHlxai1EeUwtNUo1ZHA2akNlaTNHeUI3TzViODVucXRuWi0ydUE?oc=5",
       "source": "CSO Online",
       "date": "2026-11-23T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "CrowdStrike négocierait le rachat de Zscaler (32 milliards)",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzlhQkVHWVgtVTlzVlJnaHJWOVEyTlowTjVObUxpMkJCRUZVREgxODBRZS1KdmtMbGoxSmRhT0VWeXRiV01hWEs1ZzVFalYxRkRFajdlLUdRTU92Wi03b2hvVTRCRnlzN0FTTmY5TU5SMEx0YVp5ODkxS05GZ2hDWXlyb2VGS0RVUk4tdnMwanNkYmFkakRsYW9mRmJEV0YzazhB?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-11-21T08:00:00+00:00",
       "summary": ""
     }
   ]
