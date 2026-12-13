@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-13T04:21:56+00:00",
+  "updated": "2026-12-13T21:28:07+00:00",
   "items": [
+    {
+      "title": "Announcing Prisma Access 7.0: Quantum-Safe Security, Preemptive Zero-Day Defense, and Hyper-Scale Performance",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN05tNzZSaWZnWkxJMDlmc05QUmJqeVk2X2pHLURybFpXRXdaaVJ4VkRtOTBfdDRjZmRPZHFkekZNbXBwLUtBVWxVT1BvMlhtVGRkb1J4UTViQ3Jxc2kxWk1kUXkxalljVXM2RXcyTTNqTlJXN0FNUGRuSDkzUzUya09jWDJxcG81c1RGRi11cUVTNGV2NXFOZl9JQy1KbXlMcE9mVjBBQ2JLWFJZTlEtdEtzMGozQ1BhbXI0aldjUi1xOHU1WXFIRzBPZE0yMXlMRjhuOXctWmNhQ0xFcnJObEtXdlU?oc=5",
+      "source": "Palo Alto Networks",
+      "date": "2026-12-11T01:34:41+00:00",
+      "summary": ""
+    },
     {
       "title": "Zero Trust Stops at Login for More Than Half of ZTNA Adopters, Versa Survey Finds",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDFjbG9iRGRQTHcwZkFJTFZnVkVoeGhmQ3VScE9fWFBlRDhkQTlhN050clZsSHd4MXF2YTd0SmdZVHVCTWljdm5xb0trTUU2cVkzeHFIWUJ0X2FUOWxaWmtsaFlWeFNpQXF0N1ZPQ0ozeTFiTjduSlVvTWpuazQ1RzQwS2ltR1FhRk5Kc0FON3cwM0Q5bnpLTFVOUXczS3VEZHEybGpXZ3pjdVVWYkNOTE95dG1haVpqNVY0eVpJOXppRV8yM2x2QmhSQkc0aFNWbUdJ?oc=5",
@@ -32,7 +39,7 @@
     {
       "title": "Keeper Security : prévisions en matière de cybersécurité pour 2027",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPenRraFJzM1lZTjR4V2U5bEQ0aks4VFFtenNJZlphNEVWUF9NUXlSc2prY0lwb1NQY25ITWZ5OFkxR3VpdGtYMndLT1QyZ2tWSDlibHh2NHZGM2htaDdMSXVmZnVac0dfVWZleTZuVVlGS0ZDUnV6ZGZqRlZ6MDhrOHk0bE9hQmpteUVJZHVkSk5pVEFNYlZLNE9fZU9YcTJQU3QzR0puVXE?oc=5",
-      "source": "organisator.ch",
+      "source": "www.organisator.ch",
       "date": "2026-12-09T07:56:23+00:00",
       "summary": ""
     },
@@ -58,10 +65,24 @@
       "summary": ""
     },
     {
+      "title": "CrowdStrike rachète Zscaler pour 44 milliards de dollars",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOck1PMGtGVU9CLWYzUHFhWHlDeFptU2UzYnc3YWNWSHlzYjJrVGlsVFlOLVB5WVFhNXJtZ1JiM3lTR0xVdXhiSHp4UGIxMlZzMmp5cnROMWcxYkRRMTFuMlFWU0xYbU1aemw2RnV5TjRfUlZmUk13Mkhma01uNldNbk4ycm9uM00wZWF5VFF1ZEU2Vk1yZG1QclliR3U3OE02QmU1cV9Camd6UWNvNnfSAbMBQVVfeXFMTlRNZFhyV29OQjUtNnBEV1pZaUV4NHZoRTdwUnNSQXVUVXVNZXY2bEJnNGJHdUZiZ0ZpdTdQcm1yRFRjVk5KSTlwTjU1clk3cjhUa2JvYWdlQ3ZVX2JCbm9CLWJkOGRkdXAxVkplVmVpcW9abGlxOFRLTm1OR29ILUJxQ1d4Z29tbGVxT3NPRTNaTFMycVh5VXdvc0NFUEdDOUM4TEJVZFpRa3lUdXN2UGZnWE0?oc=5",
+      "source": "Génération NT",
+      "date": "2026-11-28T08:00:00+00:00",
+      "summary": ""
+    },
+    {
       "title": "L’accord CrowdStrike-Zscaler à 44 milliards fait de lui le leader du zero trust",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTlhlWUtNZlhhaGowcFljel82SlEzRXNzRE8wbGJCNzBxS3YtTXN1RUUxSDR4cHU5cFA3eXdlZWVrSDVSWFlSSUNZMExwdUJ6bXh4UmZhb0hlUDM1MzJYRHQ1RFlMQmsyTFZaNzdxX1N6YVVsZmh6RmNzZXNHQ1hYdVZRajc5Nkp3OUcwaWhNNk9DQXdpY1JLWjBxRDFnRER6Y1BlU0txTVV5SEZFN3pfandTb2FCRGFFLXJMN2lnNHA1OHE5UEdpbEhySkktUQ?oc=5",
       "source": "Investing.com France",
       "date": "2026-11-24T08:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Zero Trust Network Access Market Size, Share | Forecast [2034]",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRnp4MjV5dk1YV01ESTVXMnQyUmhjWWpLSC1hVUU2dnRSSnZDV1QyUlZONy1vTkxlTkVBS1BFbUpIOWN1SnRmNktDemJENXdNQ1JjblE5djV0Ymk0TGFlMDRENjZodFdEaFRlWkVQZ3pzcGRENDROU2VDaTRfeThtcEZMNFJKdw?oc=5",
+      "source": "Fortune Business Insights",
+      "date": "2026-11-23T08:00:00+00:00",
       "summary": ""
     },
     {
@@ -83,27 +104,6 @@
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM3kwb2tGaHFIWXpSZzREbkNUU21odFJnamF5d2phMWpMRlQtQS10OTlLUW5PbjI4dWo4RG02V093aVFWWHRkZG56UWx3SVl1cU54OWgtQ3BWZWplRVQ0bXFqQUZXZHZQemJ6ZGRFN1NqZEE0Tnl4WlJVZDlYMTR6ekRHMkstZGhZ?oc=5",
       "source": "ITforBusiness.fr",
       "date": "2026-11-17T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "AppGate Launches Optimizer to Reduce Over-Provisioned Access Without Disrupting Users",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQzZqRU1fRk5IUFY5dUlZdFZEd0lXeHpxc2FtNG5YXzIxYkFJc2hvbVp1cTdlMWt3OWpTcHRPU1ZEM1djVkIwekNadERUdlN0MU5RbVNVdmlpSy1udDB3dlB1QS1GWWxPQzMwbUlNVXh4aXNlUk14MEZ3TzJqSkMwaVBKQVVtRHZ0OW85WndCYU1UOHdXUW90Rzdvc0owc2F3b01keURUT2Y5LVM4Q0xhWkFFclByUTEtUDNGLTZiWTJWd2FoNHFvemFmQVkyZmhuS3NOdG01UWZ0Zw?oc=5",
-      "source": "Business Wire",
-      "date": "2026-11-17T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Top zero trust vendors compared for mid-market companies",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOXzU4cDY2RFZHam1PbU1ZdHZvQVlhdmt2cWRBZUhDMHpmOGhoaW9tVm5pQzJHeUdnR2czWVU5a2VpQW5PNWgxWlNDTW1EQmdFZlUzei1qR3pPbS1NRG5mWUVfWG5OVVRUS0dGcl9XSVpvSkVad2QxdS1qOFZDbC1yV2hKUHc3RXc?oc=5",
-      "source": "Cybernews",
-      "date": "2026-11-16T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Best secure remote access solutions in 2026",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MYWtIQ0gwbHJDQ0MtNlBubHoybWM2RGxBTjZlcHNDMVFRVzJ3NFNKWmZ6ZkE1REYxWS1JR1FvQzhyTmdDdnYzRFlLUUZHVFhRWWhreC1GZGZCcmtnTmtJMVhjVmk0VlVwQ0ZmNng1U3dRT2E5YmJXdldaX2Y?oc=5",
-      "source": "Cybernews",
-      "date": "2026-11-16T08:00:00+00:00",
       "summary": ""
     }
   ]
