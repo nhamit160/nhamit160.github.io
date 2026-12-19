@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:59:52+00:00",
+  "updated": "2026-12-19T21:14:03+00:00",
   "items": [
     {
       "title": "Top 7 Zero Trust Vendors for 2027",
@@ -58,13 +58,6 @@
       "summary": ""
     },
     {
-      "title": "Zero Trust Stops at Login for More Than Half of ZTNA Adopters, Versa Survey Finds",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDFjbG9iRGRQTHcwZkFJTFZnVkVoeGhmQ3VScE9fWFBlRDhkQTlhN050clZsSHd4MXF2YTd0SmdZVHVCTWljdm5xb0trTUU2cVkzeHFIWUJ0X2FUOWxaWmtsaFlWeFNpQXF0N1ZPQ0ozeTFiTjduSlVvTWpuazQ1RzQwS2ltR1FhRk5Kc0FON3cwM0Q5bnpLTFVOUXczS3VEZHEybGpXZ3pjdVVWYkNOTE95dG1haVpqNVY0eVpJOXppRV8yM2x2QmhSQkc0aFNWbUdJ?oc=5",
-      "source": "Business Wire",
-      "date": "2026-12-10T14:00:00+00:00",
-      "summary": ""
-    },
-    {
       "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZWtRNEgxRE1SSy16SE9xTnVtTENodWJoN3Rid0hVX0ZHUkIzVkQwT0hXOXdOUjVSRUl1YnM4cHNRXzdWZzdSZTFMVkpkMXR0UWRHR1lQRTF0N2RGWWZLakp1V1FZNHlFSDIyZTNMdjlkX2tpVk1fRWFZby1QMmJXdEZZSVlYVUxkbmJtbmZjSmF1ckhkbGpPU0VMajJOQ1lwUGJFdnBfaUxRTzYzSy1rMHhRZlVfVFk1Z19IbjYzejNIcEdtUWVBRHMyUXViTEk4UW1UMkNSLUNkbjZ2aldtUjJxWjhoRTdhYzI1Tw?oc=5",
       "source": "ZDNET",
@@ -75,6 +68,13 @@
       "title": "Announcing Prisma Access 7.0: Quantum-Safe Security, Preemptive Zero-Day Defense, and Hyper-Scale Performance",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN05tNzZSaWZnWkxJMDlmc05QUmJqeVk2X2pHLURybFpXRXdaaVJ4VkRtOTBfdDRjZmRPZHFkekZNbXBwLUtBVWxVT1BvMlhtVGRkb1J4UTViQ3Jxc2kxWk1kUXkxalljVXM2RXcyTTNqTlJXN0FNUGRuSDkzUzUya09jWDJxcG81c1RGRi11cUVTNGV2NXFOZl9JQy1KbXlMcE9mVjBBQ2JLWFJZTlEtdEtzMGozQ1BhbXI0aldjUi1xOHU1WXFIRzBPZE0yMXlMRjhuOXctWmNhQ0xFcnJObEtXdlU?oc=5",
       "source": "Palo Alto Networks",
+      "date": "2026-12-10T08:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Zero Trust Stops at Login for More Than Half of ZTNA Adopters, Versa Survey Finds",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSV9Memw3aFBMcHgxZkxXNXlYM3FOVDhYOHU0NXBFOGtLaGh1Xy1ENURJazJNRHFqOXk5YWI3aHFMcjVReDNOWTlsakxKWFhvNE1iNFYyMWt2RFpvUU43TUJJVGY2MkJnSS1xU1R6cWRhZVpUb0xQUVBuZ2FfYVEydzlKMEVybllHeXpibmhsY1RTVWZoV3c?oc=5",
+      "source": "Yahoo Finance",
       "date": "2026-12-10T08:00:00+00:00",
       "summary": ""
     },
