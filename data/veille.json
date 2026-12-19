@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:58:55+00:00",
+  "updated": "2026-12-19T16:59:52+00:00",
   "items": [
     {
       "title": "Top 7 Zero Trust Vendors for 2027",
@@ -72,6 +72,13 @@
       "summary": ""
     },
     {
+      "title": "Announcing Prisma Access 7.0: Quantum-Safe Security, Preemptive Zero-Day Defense, and Hyper-Scale Performance",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN05tNzZSaWZnWkxJMDlmc05QUmJqeVk2X2pHLURybFpXRXdaaVJ4VkRtOTBfdDRjZmRPZHFkekZNbXBwLUtBVWxVT1BvMlhtVGRkb1J4UTViQ3Jxc2kxWk1kUXkxalljVXM2RXcyTTNqTlJXN0FNUGRuSDkzUzUya09jWDJxcG81c1RGRi11cUVTNGV2NXFOZl9JQy1KbXlMcE9mVjBBQ2JLWFJZTlEtdEtzMGozQ1BhbXI0aldjUi1xOHU1WXFIRzBPZE0yMXlMRjhuOXctWmNhQ0xFcnJObEtXdlU?oc=5",
+      "source": "Palo Alto Networks",
+      "date": "2026-12-10T08:00:00+00:00",
+      "summary": ""
+    },
+    {
       "title": "What CrowdStrike’s Zscaler acquisition means for MSPs",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWZXWEE3bGFXTmF2clFGQ0ltRS1YVWJSd243Zi15c0pfRTlNbFIwNDJKa2J2UlAzMGVMbGstMzJpMVIwMHdLaWRNTEhNbnZoY0NEd3BwNVgzZ19BQ0dzaEVOVEt0X0FlREdmb2lmdjk2U0d5eG56S3lqaC1SSE50cDltYnNscmluTDU0Wg?oc=5",
       "source": "ChannelE2E",
@@ -97,13 +104,6 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOck1PMGtGVU9CLWYzUHFhWHlDeFptU2UzYnc3YWNWSHlzYjJrVGlsVFlOLVB5WVFhNXJtZ1JiM3lTR0xVdXhiSHp4UGIxMlZzMmp5cnROMWcxYkRRMTFuMlFWU0xYbU1aemw2RnV5TjRfUlZmUk13Mkhma01uNldNbk4ycm9uM00wZWF5VFF1ZEU2Vk1yZG1QclliR3U3OE02QmU1cV9Camd6UWNvNnfSAbMBQVVfeXFMTlRNZFhyV29OQjUtNnBEV1pZaUV4NHZoRTdwUnNSQXVUVXVNZXY2bEJnNGJHdUZiZ0ZpdTdQcm1yRFRjVk5KSTlwTjU1clk3cjhUa2JvYWdlQ3ZVX2JCbm9CLWJkOGRkdXAxVkplVmVpcW9abGlxOFRLTm1OR29ILUJxQ1d4Z29tbGVxT3NPRTNaTFMycVh5VXdvc0NFUEdDOUM4TEJVZFpRa3lUdXN2UGZnWE0?oc=5",
       "source": "Génération NT",
       "date": "2026-11-28T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Defending Against AI Threats with Zscaler CISO Sam Curry",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1kzWk5VSUtUOGt4bF9EeDZjZnpJVWN4YkNNM3hjMTVrX1dRd1Qzbm9VR2dSQWhGVEI4OWh3YWZkMnR0dXQ0dFF3YXF5c0ljMEN1MzdJTTAxYUhHc3pZS0pWUlMyM3d4YlY0NWRIb2NVMUVpZVp2aDA4dDJkMnctMUFOZWY2OGVOdGFKRkVWQWE?oc=5",
-      "source": "Cyber Magazine",
-      "date": "2026-11-26T08:00:00+00:00",
       "summary": ""
     }
   ]
