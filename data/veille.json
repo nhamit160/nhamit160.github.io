@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T05:33:27+00:00",
+  "updated": "2026-12-21T15:08:36+00:00",
   "items": [
+    {
+      "title": "Check Point SASE: retire the corporate VPN one app at a time",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFBlSldvWmdOQ3NZQXoxV2JLZGtFUDl0Y18yQm0xRmY2Tmh4T01ySS1rWkdRek9jMndKaFN4UGNkYjBrTzZpQ2w2eDJGQ0djQ1BIMkM5cWFBYWdWZUlaeVlRZFpGakhOdGowczR3ODI3TG5VSjh0MUFScm9GLXh4bzV3?oc=5",
+      "source": "The Next Web",
+      "date": "2026-12-21T14:59:13+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Accelerating Mission Readiness Under NSPM-19 with Prisma Access",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSTJyanBxVmRtVzNTVG8yMFhJWWxma3hwTGxRQTNkM1FfVm90ZFQ4d2tSLWlzSDBuYnphM20tNlVNMjdRVmZIZ3BGb3dGYUhmTTNaSlhxOE5YYnBkWXduMW0yai1MRTRDNkxkX2VDbnhXNGxkSG1jT2JJaGk1ak5IVjIxUlNaRldscjRzX01WaDZqTFdmdzJKblI1U3VkelJFSlpUQkhPcUY4dXc?oc=5",
+      "source": "Palo Alto Networks",
+      "date": "2026-12-21T14:00:26+00:00",
+      "summary": ""
+    },
     {
       "title": "Top 7 Zero Trust Vendors for 2027",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JS0VEd1JZRlJ5Vkt2eUhnbE5aMTgxczBVRmNYU2VHZTc3VmJJRlFQSWRYdjJSeVlTQUxyTS1rZzlZbzJ1bFl4NVhSZjE0LUtsTF9jRWVzVWxNOGhZWmRr?oc=5",
@@ -65,16 +79,16 @@
       "summary": ""
     },
     {
-      "title": "Announcing Prisma Access 7.0: Quantum-Safe Security, Preemptive Zero-Day Defense, and Hyper-Scale Performance",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN05tNzZSaWZnWkxJMDlmc05QUmJqeVk2X2pHLURybFpXRXdaaVJ4VkRtOTBfdDRjZmRPZHFkekZNbXBwLUtBVWxVT1BvMlhtVGRkb1J4UTViQ3Jxc2kxWk1kUXkxalljVXM2RXcyTTNqTlJXN0FNUGRuSDkzUzUya09jWDJxcG81c1RGRi11cUVTNGV2NXFOZl9JQy1KbXlMcE9mVjBBQ2JLWFJZTlEtdEtzMGozQ1BhbXI0aldjUi1xOHU1WXFIRzBPZE0yMXlMRjhuOXctWmNhQ0xFcnJObEtXdlU?oc=5",
-      "source": "Palo Alto Networks",
+      "title": "Zero Trust Stops at Login for More Than Half of ZTNA Adopters, Versa Survey Finds",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSV9Memw3aFBMcHgxZkxXNXlYM3FOVDhYOHU0NXBFOGtLaGh1Xy1ENURJazJNRHFqOXk5YWI3aHFMcjVReDNOWTlsakxKWFhvNE1iNFYyMWt2RFpvUU43TUJJVGY2MkJnSS1xU1R6cWRhZVpUb0xQUVBuZ2FfYVEydzlKMEVybllHeXpibmhsY1RTVWZoV3c?oc=5",
+      "source": "Yahoo Finance",
       "date": "2026-12-10T08:00:00+00:00",
       "summary": ""
     },
     {
-      "title": "Zero Trust Stops at Login for More Than Half of ZTNA Adopters, Versa Survey Finds",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSV9Memw3aFBMcHgxZkxXNXlYM3FOVDhYOHU0NXBFOGtLaGh1Xy1ENURJazJNRHFqOXk5YWI3aHFMcjVReDNOWTlsakxKWFhvNE1iNFYyMWt2RFpvUU43TUJJVGY2MkJnSS1xU1R6cWRhZVpUb0xQUVBuZ2FfYVEydzlKMEVybllHeXpibmhsY1RTVWZoV3c?oc=5",
-      "source": "Yahoo Finance",
+      "title": "Announcing Prisma Access 7.0: Quantum-Safe Security, Preemptive Zero-Day Defense, and Hyper-Scale Performance",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN05tNzZSaWZnWkxJMDlmc05QUmJqeVk2X2pHLURybFpXRXdaaVJ4VkRtOTBfdDRjZmRPZHFkekZNbXBwLUtBVWxVT1BvMlhtVGRkb1J4UTViQ3Jxc2kxWk1kUXkxalljVXM2RXcyTTNqTlJXN0FNUGRuSDkzUzUya09jWDJxcG81c1RGRi11cUVTNGV2NXFOZl9JQy1KbXlMcE9mVjBBQ2JLWFJZTlEtdEtzMGozQ1BhbXI0aldjUi1xOHU1WXFIRzBPZE0yMXlMRjhuOXctWmNhQ0xFcnJObEtXdlU?oc=5",
+      "source": "Palo Alto Networks",
       "date": "2026-12-10T08:00:00+00:00",
       "summary": ""
     },
@@ -90,20 +104,6 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ3ZDNGpKNXAyWlFmMXdEa2xuU0VxbGp3YzFMUW5JSHNGcFYzb2o5V0xpR2h5NUJ6S3BnLUp6RmJZY2VDQTByTXVyX3pXVzNTODFFN3ZDZ1lEYTVIUUlMSkl5SUgyMFlhbGo2MWZFMEZwaTVlLW9hRzRmcVpRLUNPVkljWHlGYVFvaG4wZUdCRUl0d1k?oc=5",
       "source": "Illumio",
       "date": "2026-12-04T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Zscaler Accelerates the Transition to Post-Quantum Security",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONER4LXRsT09ZeHUzanNyYmFTMjBTRUZqV3JWdGNGZWlONWxvd29zOWRNbDFhSHQtLVlwbjF1amhuMFB2dERZU3U5MUNmcmxKc3hzOU1jeGRHRVM3SlVSRmhnWXRNYzVQR3VaTlpfWGtJdGlDS1ZNbTkwcFhreGJvTUhTTFF2M0JEcVYzMHFjTXZSbEQ0NmFZd1lwZ2xpOXM?oc=5",
-      "source": "Zscaler",
-      "date": "2026-12-03T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Zero Trust Network Access Market Size, Share | Forecast [2034]",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRnp4MjV5dk1YV01ESTVXMnQyUmhjWWpLSC1hVUU2dnRSSnZDV1QyUlZONy1vTkxlTkVBS1BFbUpIOWN1SnRmNktDemJENXdNQ1JjblE5djV0Ymk0TGFlMDRENjZodFdEaFRlWkVQZ3pzcGRENDROU2VDaTRfeThtcEZMNFJKdw?oc=5",
-      "source": "Fortune Business Insights",
-      "date": "2026-11-30T08:00:00+00:00",
       "summary": ""
     }
   ]
