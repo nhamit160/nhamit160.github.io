@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-22T13:56:20+00:00",
+  "updated": "2026-12-22T23:01:48+00:00",
   "items": [
+    {
+      "title": "Remote Desktop Access Takes Zero Trust Beyond the Network",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mYTVhUGVndXA4NV8td1VvcUlRb3FhZWdyQ0t3Z2x3cEU1RW13M1FxRWh4QjlFR2t2TTlHc09xQ3h5N0JONzdQOXkxTThNVHhYNkxVc2VPeXBxZ24tQVpYak9od3dnWjUxeTh4bnFLcnZ1NHlWZURCLQ?oc=5",
+      "source": "Information Security Buzz",
+      "date": "2026-12-22T11:51:01+00:00",
+      "summary": ""
+    },
     {
       "title": "How to add Zero Trust without re-platforming",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IOXphY0hYVFUyQ3cySkZERVpsSS1GaUV3ZlJjOFBObGhZSVpocWkxblJaSnNXa1dSbTl2eUVQdVFTblQ5TURSQ0VVN2UtRlRnSEFncnpRS1BtMVdIQmRoM0RLQmh2ZkxDdW5pYVBxUVJvdw?oc=5",
@@ -79,6 +86,13 @@
       "summary": ""
     },
     {
+      "title": "Latin-America Zero Trust Network Access (ZTNA) Market Size, Share,Trends, Growth Analysis Report, 2030",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQXzQxOGtEdHdQSUlFV19CZkcyMkdsRW1hZGNhdnZ3NmVNdUpDT2IxX3NDTTM4ZFp2clpYdWY2cGVUSWpVajd4eUJaUWsyNHpTcERVaHdqRjFtWkxGRUI4Y1JUNTJYWVNhZ3R6MVR0ZnBGVi0wRkhBU2FrNkY0amNaNENiUHZobHA0TjRBS3NqWlJ1ak9aTWw3aGZ0Wl9YeXpfdTl2T3d4NWZMN09WZFZr?oc=5",
+      "source": "MarketsandMarkets",
+      "date": "2026-12-13T18:04:18+00:00",
+      "summary": ""
+    },
+    {
       "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZWtRNEgxRE1SSy16SE9xTnVtTENodWJoN3Rid0hVX0ZHUkIzVkQwT0hXOXdOUjVSRUl1YnM4cHNRXzdWZzdSZTFMVkpkMXR0UWRHR1lQRTF0N2RGWWZLakp1V1FZNHlFSDIyZTNMdjlkX2tpVk1fRWFZby1QMmJXdEZZSVlYVUxkbmJtbmZjSmF1ckhkbGpPU0VMajJOQ1lwUGJFdnBfaUxRTzYzSy1rMHhRZlVfVFk1Z19IbjYzejNIcEdtUWVBRHMyUXViTEk4UW1UMkNSLUNkbjZ2aldtUjJxWjhoRTdhYzI1Tw?oc=5",
       "source": "ZDNET",
@@ -90,20 +104,6 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSV9Memw3aFBMcHgxZkxXNXlYM3FOVDhYOHU0NXBFOGtLaGh1Xy1ENURJazJNRHFqOXk5YWI3aHFMcjVReDNOWTlsakxKWFhvNE1iNFYyMWt2RFpvUU43TUJJVGY2MkJnSS1xU1R6cWRhZVpUb0xQUVBuZ2FfYVEydzlKMEVybllHeXpibmhsY1RTVWZoV3c?oc=5",
       "source": "Yahoo Finance",
       "date": "2026-12-10T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Announcing Prisma Access 7.0: Quantum-Safe Security, Preemptive Zero-Day Defense, and Hyper-Scale Performance",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPN05tNzZSaWZnWkxJMDlmc05QUmJqeVk2X2pHLURybFpXRXdaaVJ4VkRtOTBfdDRjZmRPZHFkekZNbXBwLUtBVWxVT1BvMlhtVGRkb1J4UTViQ3Jxc2kxWk1kUXkxalljVXM2RXcyTTNqTlJXN0FNUGRuSDkzUzUya09jWDJxcG81c1RGRi11cUVTNGV2NXFOZl9JQy1KbXlMcE9mVjBBQ2JLWFJZTlEtdEtzMGozQ1BhbXI0aldjUi1xOHU1WXFIRzBPZE0yMXlMRjhuOXctWmNhQ0xFcnJObEtXdlU?oc=5",
-      "source": "Palo Alto Networks",
-      "date": "2026-12-10T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "What CrowdStrike’s Zscaler acquisition means for MSPs",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWZXWEE3bGFXTmF2clFGQ0ltRS1YVWJSd243Zi15c0pfRTlNbFIwNDJKa2J2UlAzMGVMbGstMzJpMVIwMHdLaWRNTEhNbnZoY0NEd3BwNVgzZ19BQ0dzaEVOVEt0X0FlREdmb2lmdjk2U0d5eG56S3lqaC1SSE50cDltYnNscmluTDU0Wg?oc=5",
-      "source": "ChannelE2E",
-      "date": "2026-12-07T08:00:00+00:00",
       "summary": ""
     }
   ]
