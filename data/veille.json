@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-23T13:43:03+00:00",
+  "updated": "2026-12-23T22:53:52+00:00",
   "items": [
+    {
+      "title": "How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdks3Ni1SOHFDWTZJOW1SejZPRzNpRFRfcXQ4VFl3NlBySmotWURqR3BOZXdqMXB0VlUxeW5nNWR6anhRZUk3aXZRWHdJcHVfN1lMNVFGYnRoVVRuWXhEbzUwR2J1ZUcxNVdYcnFoRE5zeGk3RjY2TzRpWEZlaThzMXo4NGVYeWRJSjZLdnZkMWFoVGhkeHdpWTFUSWJuNWo2Z0pZUg?oc=5",
+      "source": "Sophos",
+      "date": "2026-12-22T12:02:32+00:00",
+      "summary": ""
+    },
     {
       "title": "Remote Desktop Access Takes Zero Trust Beyond the Network",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mYTVhUGVndXA4NV8td1VvcUlRb3FhZWdyQ0t3Z2x3cEU1RW13M1FxRWh4QjlFR2t2TTlHc09xQ3h5N0JONzdQOXkxTThNVHhYNkxVc2VPeXBxZ24tQVpYak9od3dnWjUxeTh4bnFLcnZ1NHlWZURCLQ?oc=5",
@@ -97,13 +104,6 @@
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZWtRNEgxRE1SSy16SE9xTnVtTENodWJoN3Rid0hVX0ZHUkIzVkQwT0hXOXdOUjVSRUl1YnM4cHNRXzdWZzdSZTFMVkpkMXR0UWRHR1lQRTF0N2RGWWZLakp1V1FZNHlFSDIyZTNMdjlkX2tpVk1fRWFZby1QMmJXdEZZSVlYVUxkbmJtbmZjSmF1ckhkbGpPU0VMajJOQ1lwUGJFdnBfaUxRTzYzSy1rMHhRZlVfVFk1Z19IbjYzejNIcEdtUWVBRHMyUXViTEk4UW1UMkNSLUNkbjZ2aldtUjJxWjhoRTdhYzI1Tw?oc=5",
       "source": "ZDNET",
       "date": "2026-12-10T09:41:13+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Zero Trust Stops at Login for More Than Half of ZTNA Adopters, Versa Survey Finds",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSV9Memw3aFBMcHgxZkxXNXlYM3FOVDhYOHU0NXBFOGtLaGh1Xy1ENURJazJNRHFqOXk5YWI3aHFMcjVReDNOWTlsakxKWFhvNE1iNFYyMWt2RFpvUU43TUJJVGY2MkJnSS1xU1R6cWRhZVpUb0xQUVBuZ2FfYVEydzlKMEVybllHeXpibmhsY1RTVWZoV3c?oc=5",
-      "source": "Yahoo Finance",
-      "date": "2026-12-10T08:00:00+00:00",
       "summary": ""
     }
   ]
