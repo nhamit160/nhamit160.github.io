@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-25T13:40:59+00:00",
+  "updated": "2026-12-25T22:50:30+00:00",
   "items": [
+    {
+      "title": "Zscaler Zero Trust Cloud : conformité des soins de santé prête pour l'audit",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcE1QOGQzLW96UmxRVjlqVkhULUd2RlhaV05rWHpBbnl5bEVoTFp3ZkJNcGIwRHNYLTFWVVdDcEU4NEd2OXU3VlhkMjQ4VXBIdW5OUFhURjlZZGt5TFJxNEtVN19peHlYc3JHXzhUSUptaTRDUmwtSXlRdWwzQ0hYRXU4NUpLZGxYcGprOUR2dUQtYjRnUXQxNXZGVWttSnk3OV9oUXUtYw?oc=5",
+      "source": "OrcaRouter",
+      "date": "2026-12-24T17:46:20+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Enterprise Business VPN in 2027: 10 Ranked",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91NjNZMVNtRHBaZEJyRFJqTGUtbk5DcE85ZXppd2Z2QmVHUHRTWFNsTy14dTN3MGdmQ1RpcEJlNU1tVDlhNXFSaW9BcnlvT2t3eU0zcWo2b3p3cjJZUS04ZFNlNFNsYW5rYllB0gFwQVVfeXFMTzU5b3NuWllmZ2pJSEpiclhOall5RnlFaEZQblpDQmdVSlluQjN0Q3NWSnhCeVV2OTJ4cXRvZ0FEcXVEWE0xYU5hakg4dGd6S3d6YmpNYWdmTFAxX0tvY0tlWHJObnpNczU3NTUtMkFKRg?oc=5",
+      "source": "CyberSecurityNews",
+      "date": "2026-12-24T07:49:40+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Business VPN for Small Businesses in 2027: Power Rankings",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05ZWRBNXN1Z0lCaHFhaXZMRFZvMXRid2UtRWJ6Qk1McTNwVGUwM1dMeF84TFRaUjZrMHgxMENjSVVtU25MX29UUEt6VVV6STlyVXEwY2tvNWdlSVRmUFJzVk96MzdjaTctTHhuNS01c9IBdEFVX3lxTFBrZkJCLUpIUGl6bnpqUktFMlIxYW1KZV93WTNyMnZjS0cxU2hYVTd3M1hhSjVrZDhPd3hYTEtuQTZqQVZkMmpSWm02NDd4T0JrNnRpNGdPTTJvZ2I0UnVselVsRkJ2ZFlWcGw4MVRJQkppdzE5?oc=5",
+      "source": "CyberSecurityNews",
+      "date": "2026-12-24T07:43:27+00:00",
+      "summary": ""
+    },
+    {
+      "title": "How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdks3Ni1SOHFDWTZJOW1SejZPRzNpRFRfcXQ4VFl3NlBySmotWURqR3BOZXdqMXB0VlUxeW5nNWR6anhRZUk3aXZRWHdJcHVfN1lMNVFGYnRoVVRuWXhEbzUwR2J1ZUcxNVdYcnFoRE5zeGk3RjY2TzRpWEZlaThzMXo4NGVYeWRJSjZLdnZkMWFoVGhkeHdpWTFUSWJuNWo2Z0pZUg?oc=5",
+      "source": "Sophos",
+      "date": "2026-12-22T12:02:32+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Remote Desktop Access Takes Zero Trust Beyond the Network",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mYTVhUGVndXA4NV8td1VvcUlRb3FhZWdyQ0t3Z2x3cEU1RW13M1FxRWh4QjlFR2t2TTlHc09xQ3h5N0JONzdQOXkxTThNVHhYNkxVc2VPeXBxZ24tQVpYak9od3dnWjUxeTh4bnFLcnZ1NHlWZURCLQ?oc=5",
+      "source": "Information Security Buzz",
+      "date": "2026-12-22T11:51:01+00:00",
+      "summary": ""
+    },
+    {
+      "title": "How to add Zero Trust without re-platforming",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IOXphY0hYVFUyQ3cySkZERVpsSS1GaUV3ZlJjOFBObGhZSVpocWkxblJaSnNXa1dSbTl2eUVQdVFTblQ5TURSQ0VVN2UtRlRnSEFncnpRS1BtMVdIQmRoM0RLQmh2ZkxDdW5pYVBxUVJvdw?oc=5",
+      "source": "Cisco Duo",
+      "date": "2026-12-21T21:31:52+00:00",
+      "summary": ""
+    },
+    {
+      "title": "With Check Point SASE, enterprises can retire the VPN one app at a time",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFBlSldvWmdOQ3NZQXoxV2JLZGtFUDl0Y18yQm0xRmY2Tmh4T01ySS1rWkdRek9jMndKaFN4UGNkYjBrTzZpQ2w2eDJGQ0djQ1BIMkM5cWFBYWdWZUlaeVlRZFpGakhOdGowczR3ODI3TG5VSjh0MUFScm9GLXh4bzV3?oc=5",
+      "source": "The Next Web",
+      "date": "2026-12-21T14:59:13+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Accelerating Mission Readiness Under NSPM-19 with Prisma Access",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSTJyanBxVmRtVzNTVG8yMFhJWWxma3hwTGxRQTNkM1FfVm90ZFQ4d2tSLWlzSDBuYnphM20tNlVNMjdRVmZIZ3BGb3dGYUhmTTNaSlhxOE5YYnBkWXduMW0yai1MRTRDNkxkX2VDbnhXNGxkSG1jT2JJaGk1ak5IVjIxUlNaRldscjRzX01WaDZqTFdmdzJKblI1U3VkelJFSlpUQkhPcUY4dXc?oc=5",
+      "source": "Palo Alto Networks",
+      "date": "2026-12-21T14:00:26+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Top 7 Zero Trust Vendors for 2027",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JS0VEd1JZRlJ5Vkt2eUhnbE5aMTgxczBVRmNYU2VHZTc3VmJJRlFQSWRYdjJSeVlTQUxyTS1rZzlZbzJ1bFl4NVhSZjE0LUtsTF9jRWVzVWxNOGhZWmRr?oc=5",
+      "source": "Fortra",
+      "date": "2026-12-18T19:22:46+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Steal a session and many ZTNA setups won’t ask who you are again",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZak1aTEhaekF4ZURNLWlzZW1ldnRyN01UTFM0WXJfODJNUVYySFFybWp6YzZNSjd1ZTBEaUdIZ2FYMG80RXlhNDBRVDd1V3BQeFZBNUlxUFV4MlJKMHdXT1JDZUdwSkdka3E4VG5Nbw?oc=5",
+      "source": "Help Net Security",
+      "date": "2026-12-18T05:00:58+00:00",
+      "summary": ""
+    },
+    {
+      "title": "AppGate Appoints Jeff Skinner as Chief Revenue Officer to Expand Zero Trust Access for IT, OT and AI",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTGs1cFNoOU1heUgzM0JjNTdGV2FMUWlsLXo5NjZXZXZvR3lXNTZPX2lRVnJPd3dpTHlpNTVZd2VReXRsVi1BblJZcjlEU3NzYnR3SXRwT2ozTDNhNEhRSkFOb1JjOTEwSnljZmFPVkdyVXBoZG9iSm40bUM0cXptYTdFQWw0am1SVWk3TWdTcGhpRGhyWDVKZ0ttWHZQSXk2?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-17T13:30:00+00:00",
+      "summary": ""
+    },
+    {
+      "title": "Megazone Cloud Partners with Zscaler to Address 'Security Gaps' During Cloud Migration",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EUDBVVVNXa0tDRmVoZnR0MjgyWFNmTDAtMF9Rc2RKY25reDl2dXJId2pfejgzaDJZLWJxYkc2emszWEg0Tk9iRTBRR1MzSVFGUTNWME9GSlIyWl9UWDNNMw?oc=5",
+      "source": "finance.biggo.com",
+      "date": "2026-12-16T19:12:01+00:00",
+      "summary": ""
+    },
     {
       "title": "ZTNA : 4 offres comparées face au VPN dès 0 $",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUpieXRicXllUHNNY1YyNXdZQXU3ZWpvdU1BV0IzNlpDWk5GZ3B2LWFTY251anF6cE9NT1VRa1l4VXhpdDJhWmZPVWt5eWs5UVpIZVIyNlEyZzBKSzYtTUszU1R5TG9aLWt1V0VjYjRLMmtlUFJ2Rl83eDFZcDZJSFdHVjBmbzF0Zkl4VERWZXdZRGFUd0RvVElsdW05alBOQXVCN0twdmRRdw?oc=5",
@@ -9,101 +93,17 @@
       "summary": ""
     },
     {
-      "title": "\"Au lieu d’apporter une sécurité générique, j’absorbe des usages et j’en fais des règles Zero Trust.\"",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLVB1T1VfUzUzSjZXRkpLdTE3TWwwSU1PVFlGWjRsTXo4Z3BWUTMxTkhLRG1OTTJGVHRydFFIUDFjQTVJVE81WXFnLUV2eGlZMUNfVkFiVS04eHZjdTNicUNBRV9DaTRKT0VBcTdiX0VKaDU4enlqa09sbmpOckIxMHpMYTZxVlJVeDkxWHQ2eXFoU2duRjZjY3dJbFgtX2RqeE51dkpQSUZQNm5Kem94dS1QM0lPTXpP?oc=5",
-      "source": "Global Security Mag Online",
-      "date": "2026-12-14T02:12:58+00:00",
+      "title": "Secure Every Connection Without Slowing Education",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHJYSTJVeWx2OHoxV3BTVU1NZDFvWndmOXR4N0NKZjQyazVJUmExVXNVbEhrekFXTHRqQ3NSLXBOUXRndzNPbWNMQmNDb2FZSEE5OE45bjJKeDRibFBsYl9hc2h1Z1VFaUNudEttWXNMUXdXRnZiZXN6R2h1alA2akhmYlNkN1ltQ0E?oc=5",
+      "source": "Cisco Blogs",
+      "date": "2026-12-14T16:05:09+00:00",
       "summary": ""
     },
     {
-      "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZWtRNEgxRE1SSy16SE9xTnVtTENodWJoN3Rid0hVX0ZHUkIzVkQwT0hXOXdOUjVSRUl1YnM4cHNRXzdWZzdSZTFMVkpkMXR0UWRHR1lQRTF0N2RGWWZLakp1V1FZNHlFSDIyZTNMdjlkX2tpVk1fRWFZby1QMmJXdEZZSVlYVUxkbmJtbmZjSmF1ckhkbGpPU0VMajJOQ1lwUGJFdnBfaUxRTzYzSy1rMHhRZlVfVFk1Z19IbjYzejNIcEdtUWVBRHMyUXViTEk4UW1UMkNSLUNkbjZ2aldtUjJxWjhoRTdhYzI1Tw?oc=5",
-      "source": "ZDNET",
-      "date": "2026-12-10T09:41:13+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Zscaler Accelerates the Transition to Post-Quantum Security",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONER4LXRsT09ZeHUzanNyYmFTMjBTRUZqV3JWdGNGZWlONWxvd29zOWRNbDFhSHQtLVlwbjF1amhuMFB2dERZU3U5MUNmcmxKc3hzOU1jeGRHRVM3SlVSRmhnWXRNYzVQR3VaTlpfWGtJdGlDS1ZNbTkwcFhreGJvTUhTTFF2M0JEcVYzMHFjTXZSbEQ0NmFZd1lwZ2xpOXM?oc=5",
-      "source": "Zscaler",
-      "date": "2026-12-03T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "L’accord CrowdStrike-Zscaler à 44 milliards fait de lui le leader du zero trust",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTlhlWUtNZlhhaGowcFljel82SlEzRXNzRE8wbGJCNzBxS3YtTXN1RUUxSDR4cHU5cFA3eXdlZWVrSDVSWFlSSUNZMExwdUJ6bXh4UmZhb0hlUDM1MzJYRHQ1RFlMQmsyTFZaNzdxX1N6YVVsZmh6RmNzZXNHQ1hYdVZRajc5Nkp3OUcwaWhNNk9DQXdpY1JLWjBxRDFnRER6Y1BlU0txTVV5SEZFN3pfandTb2FCRGFFLXJMN2lnNHA1OHE5UEdpbEhySkktUQ?oc=5",
-      "source": "Investing.com France",
-      "date": "2026-11-24T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "CrowdStrike s'offre Zscaler pour 44 milliards de dollars et change de dimension...",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdzBlSUkwVGlHU1BBOXVyRC1hX1N3U2N0ejN3dnNFT1pQTG9ac2hOdmlxcTRDdHN2aC1HT2dzVmh6eFdQal84ZWJFR0VCa3RYbW00T1h3MTU0Vy1CVzdqbThpWU83QnZJTDU3WkdaU0JLMnhsNTNlUkZ6bllRX0x3ZVc4eVFQR2tWbHZBc2RLUEhVcVpIVTl0VHliVG9zYk9fOW1BYk5lc0xNQVBaamp1b0pIa2lUSWt4TVRUakJ6d2NwWUXSAcgBQVVfeXFMT3VpZDN1RHpvTWhLWkxwaUwxVVpVb1E3eFp4Vm9HdTF0YmNxRGY2OGNLWkxydnAtWjBSUlEycnV2SFFoTGhvWS1hZ2RIXzlETmVEbGR0MGdrcjNBYmVOcVphTEtOdEExZFZsUE8tZ01vZE9neXVHWDBFODM4X0pHcC1VMWs0dVVtOUlhZlloekJpRUJhMHl3SkEteEZBWTZJb3hpRFplZ0EzRk00NWRRNFVlRzE4SVBMbThLRmpqbG5lY2dWNWQxQl8?oc=5",
-      "source": "Fortuneo",
-      "date": "2026-11-23T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Zscaler s'envole et CrowdStrike dévisse avec leur mariage...",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1hXV2oycTdLTXpwZ19IMHhOTHlnQjk0SXVTYmM5YkNJUnU1aHNENUFqWkRrdWZLRVdNem9kbkdEcnpNR3hxaVl1eDctT0hOb3hqbUVHR0VFZFdqclM2NTQybTVCN1RDM3Z4V1JQc3puZDVHdzZ3SjFjS25WNzFVbzRRZzFWSG1MZ1BqLWVIbndjbC1RcG5qdmVtVUtxZDF2Z0RRMkNn0gGrAUFVX3lxTE45VHhDbXBQSkYyQU9QSXR3SWo0b1kxc29NLVluQmp6ZWQzZC1ZQkFXWklkT2hZYUdUQUNoczZ4bF9pZndRVTVXU2gwMHk2aU00aHJZaXNKcm9uSEFsQkhCWjNPS1BPY2M4alduaEkwYkl0S05felMydnUwRFh2ZmpaWWFULXI5OVhQaWE4anZwZEJtd09lUzRjdkN2czdNMVA1VmtvV3ZBelNBOA?oc=5",
-      "source": "Fortuneo",
-      "date": "2026-11-23T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "CrowdStrike accepte d’acquérir Zscaler pour sécuriser les connexions des agents d’IA",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc1h3YWdFeV90eUw3MV9IcHFPYi1wZGhpUU5DSzhtdm9WQlYxS2lEUU9BNW8xWHRCUUNqS2EyVUtTOEd6U2tZSzFkM1l0bml4RkpwSFNTc0t1SHFnamxLOWNwZGRUaDhaZ0tlTHM0X1V6ZWg3WnVjYnR6bWQyRjRzSkItbWFrUzVnRlJkZHZjcHZLanRFblBlSg?oc=5",
-      "source": "Unite.AI",
-      "date": "2026-11-23T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "CrowdStrike négocierait le rachat de Zscaler (32 milliards)",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMzlhQkVHWVgtVTlzVlJnaHJWOVEyTlowTjVObUxpMkJCRUZVREgxODBRZS1KdmtMbGoxSmRhT0VWeXRiV01hWEs1ZzVFalYxRkRFajdlLUdRTU92Wi03b2hvVTRCRnlzN0FTTmY5TU5SMEx0YVp5ODkxS05GZ2hDWXlyb2VGS0RVUk4tdnMwanNkYmFkakRsYW9mRmJEV0YzazhB?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-11-21T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Anthony Braye (Le Point) : « Aujourd’hui, 100 % de nos flux d’administration passent par le bastion »",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM3kwb2tGaHFIWXpSZzREbkNUU21odFJnamF5d2phMWpMRlQtQS10OTlLUW5PbjI4dWo4RG02V093aVFWWHRkZG56UWx3SVl1cU54OWgtQ3BWZWplRVQ0bXFqQUZXZHZQemJ6ZGRFN1NqZEE0Tnl4WlJVZDlYMTR6ekRHMkstZGhZ?oc=5",
-      "source": "ITforBusiness.fr",
-      "date": "2026-11-17T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "HEARTBOT AI lance AnyInsight Edge, mettant fin au dilemme entre IA privée et productivité des agents",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeDlSMnNacWhYOFphT1JTaUdfUGZCOFU3TEtSdWZLWHYySUNVZXhvNVZ5N0JKRUZVUE1LeTM0Wm1kdTYzaW12eF85cFI4VWZuUmNHRjR5NTdYMS1yN3E2Wk1qenAya3MzZExEVzd2dVF6bktJcC1XNUNYc0laXzRKRmpKN2JrMUtKSmJTdUgxMlhsZW5FdEdNN2lHeFVzb1QxSTR0UE9YQVZjU1FYT1FkZ0E4WW9rVm9KSEQzX2VrWUU4SVoxdU5RZ2xsU0pjRFIydEV1cGh6em5TMDEzSEkxNzgxWm1GLXZUTkpBalVWMkN3elFoZlRtcUtn?oc=5",
-      "source": "PR Newswire",
-      "date": "2026-11-13T13:08:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Shane Barney : « L'IA automatise les cyberattaques »",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2JJMmZxUVRLal9PLTVoclFQcjNXUjJXTktrZkpYendWUUNVdDBuRFhsQ2JQakJnSUZWQ0lBcTNNdUpKN0c1WjBSRWkydmNwVFZtdXJpVHowT0w5b3c0aWdnWTRGYjF2SjZnXzEtY3pLVWNrVEFHUXZRNGlTbDRjbFRZbzA4UFV3bGFrT0lJWk04OEc3RF9ReWhJY3JKMWdSTGx0RXZfVTJBNkNZbG4wSQ?oc=5",
-      "source": "Presse Agence",
-      "date": "2026-11-13T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Cloud et agents IA : pourquoi l'identité devient le nouveau socle de la cybersécurité",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdHlNR1dWLTRKRll6T21zTUZkdkF1cndza0dPVmhySnZ4MzM5SjVNemVaUkVvMXFZVHdxei1jempzOElVbUVBeGVsQjZzSm5DeFBkaWNtckxGV0MtMFRsMTVhNWN0d2d0dEJYX0Q3ZDJ3V19saEl6Q0hOdVVWcnlfUmwyN3JSYllpT3R5ZjJhZGlCcXFyeEpETDJiUGRRbHpzWmd3SmgwQXdBU3NfSDdvUWIzU2c4STBqM2EycUo3eTNsRnMwd1FCZmxaUGtpRW03?oc=5",
-      "source": "JDN",
-      "date": "2026-11-09T08:00:00+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Performances et sécurité à l'ère du Zero Trust, la nouvelle ère des accès distants",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmFaZUFrYnd2eDQtVHJYSVdfcWNvaVBkal9qNERRdDF6UmllcHNXbFhSaTJrZnFOQVcyTTlENzRSVXRZd3YyZ0FWbVVQMmpwNzNXdTAwbGw2ZHhZcFFtVElsZ1VTR25YOXd3NWl1djFVOE0wZHVUWFhRZ21xWkg3NVFPd2hwSFBMcU1yWnMtYXNadUxjV1MtM1dfUGRjeGg4WHhTVXI2bjN5OG5CT3o2VHp4TGlpaXRnVWlaMA?oc=5",
-      "source": "Le Monde Informatique",
-      "date": "2026-11-08T05:59:09+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Top 10 des solutions ZTNA: évaluations, taille et tarification",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlbjQ4S1FZV1doM2NxSFVUZHhvOW5RQ1lEWGk0SHlRTGlFWXVyU3EtLVZGZzNTd1ZHNHZaSlJDVDM2QW5KY3ZaRktyU3Vqd1RUeEE?oc=5",
-      "source": "AIMultiple",
-      "date": "2026-11-04T08:00:00+00:00",
+      "title": "Zero Trust in the Age of AI: A CISO Guide to Governing AI Agent Access",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHVBak5jUFI4U1Rtd280WHR6aFhuZ0NCN0dSamRlSkladVNwN0t5UXJXZTlOZTlDX2UwOXFFZTFFbVNRRWEyajJvRzRHNU5qZjZTcHY1czM3a25FOU4yS0tyVGwzYmd0RTY0N1hpeEZoaGptVHl4SEZUbDlhVFhrajAxVDgzUTVQenNqUUZ6dlU3WWN5TmN5S3lDWnJ6UW81ZHFYSVpuTS0yMHhiZERxUzBtc3g?oc=5",
+      "source": "Cybersecurity Insiders",
+      "date": "2026-12-14T11:41:43+00:00",
       "summary": ""
     }
   ]
