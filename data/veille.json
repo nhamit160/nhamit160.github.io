@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-26T05:49:21+00:00",
+  "updated": "2026-12-26T12:57:18+00:00",
   "items": [
-    {
-      "title": "How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdks3Ni1SOHFDWTZJOW1SejZPRzNpRFRfcXQ4VFl3NlBySmotWURqR3BOZXdqMXB0VlUxeW5nNWR6anhRZUk3aXZRWHdJcHVfN1lMNVFGYnRoVVRuWXhEbzUwR2J1ZUcxNVdYcnFoRE5zeGk3RjY2TzRpWEZlaThzMXo4NGVYeWRJSjZLdnZkMWFoVGhkeHdpWTFUSWJuNWo2Z0pZUg?oc=5",
-      "source": "Sophos",
-      "date": "2026-12-25T18:10:46+00:00",
-      "summary": ""
-    },
     {
       "title": "How to add Zero Trust without re-platforming",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IOXphY0hYVFUyQ3cySkZERVpsSS1GaUV3ZlJjOFBObGhZSVpocWkxblJaSnNXa1dSbTl2eUVQdVFTblQ5TURSQ0VVN2UtRlRnSEFncnpRS1BtMVdIQmRoM0RLQmh2ZkxDdW5pYVBxUVJvdw?oc=5",
@@ -34,6 +27,13 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05ZWRBNXN1Z0lCaHFhaXZMRFZvMXRid2UtRWJ6Qk1McTNwVGUwM1dMeF84TFRaUjZrMHgxMENjSVVtU25MX29UUEt6VVV6STlyVXEwY2tvNWdlSVRmUFJzVk96MzdjaTctTHhuNS01c9IBdEFVX3lxTFBrZkJCLUpIUGl6bnpqUktFMlIxYW1KZV93WTNyMnZjS0cxU2hYVTd3M1hhSjVrZDhPd3hYTEtuQTZqQVZkMmpSWm02NDd4T0JrNnRpNGdPTTJvZ2I0UnVselVsRkJ2ZFlWcGw4MVRJQkppdzE5?oc=5",
       "source": "CyberSecurityNews",
       "date": "2026-12-24T07:43:27+00:00",
+      "summary": ""
+    },
+    {
+      "title": "How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdks3Ni1SOHFDWTZJOW1SejZPRzNpRFRfcXQ4VFl3NlBySmotWURqR3BOZXdqMXB0VlUxeW5nNWR6anhRZUk3aXZRWHdJcHVfN1lMNVFGYnRoVVRuWXhEbzUwR2J1ZUcxNVdYcnFoRE5zeGk3RjY2TzRpWEZlaThzMXo4NGVYeWRJSjZLdnZkMWFoVGhkeHdpWTFUSWJuNWo2Z0pZUg?oc=5",
+      "source": "Sophos",
+      "date": "2026-12-22T12:02:32+00:00",
       "summary": ""
     },
     {
