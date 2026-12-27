@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:46:28+00:00",
+  "updated": "2026-12-27T05:40:19+00:00",
   "items": [
     {
       "title": "How to add Zero Trust without re-platforming",
@@ -44,6 +44,13 @@
       "summary": ""
     },
     {
+      "title": "With Check Point SASE, enterprises can retire the VPN one app at a time",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSFBlSldvWmdOQ3NZQXoxV2JLZGtFUDl0Y18yQm0xRmY2Tmh4T01ySS1rWkdRek9jMndKaFN4UGNkYjBrTzZpQ2w2eDJGQ0djQ1BIMkM5cWFBYWdWZUlaeVlRZFpGakhOdGowczR3ODI3TG5VSjh0MUFScm9GLXh4bzV3?oc=5",
+      "source": "The Next Web",
+      "date": "2026-12-21T14:59:13+00:00",
+      "summary": ""
+    },
+    {
       "title": "Accelerating Mission Readiness Under NSPM-19 with Prisma Access",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSTJyanBxVmRtVzNTVG8yMFhJWWxma3hwTGxRQTNkM1FfVm90ZFQ4d2tSLWlzSDBuYnphM20tNlVNMjdRVmZIZ3BGb3dGYUhmTTNaSlhxOE5YYnBkWXduMW0yai1MRTRDNkxkX2VDbnhXNGxkSG1jT2JJaGk1ak5IVjIxUlNaRldscjRzX01WaDZqTFdmdzJKblI1U3VkelJFSlpUQkhPcUY4dXc?oc=5",
       "source": "Palo Alto Networks",
@@ -68,7 +75,7 @@
       "title": "AppGate Appoints Jeff Skinner as Chief Revenue Officer to Expand Zero Trust Access for IT, OT and AI",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTGs1cFNoOU1heUgzM0JjNTdGV2FMUWlsLXo5NjZXZXZvR3lXNTZPX2lRVnJPd3dpTHlpNTVZd2VReXRsVi1BblJZcjlEU3NzYnR3SXRwT2ozTDNhNEhRSkFOb1JjOTEwSnljZmFPVkdyVXBoZG9iSm40bUM0cXptYTdFQWw0am1SVWk3TWdTcGhpRGhyWDVKZ0ttWHZQSXk2?oc=5",
       "source": "Yahoo Finance",
-      "date": "2026-12-17T13:30:00+00:00",
+      "date": "2026-12-17T08:00:00+00:00",
       "summary": ""
     },
     {
@@ -97,13 +104,6 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHVBak5jUFI4U1Rtd280WHR6aFhuZ0NCN0dSamRlSkladVNwN0t5UXJXZTlOZTlDX2UwOXFFZTFFbVNRRWEyajJvRzRHNU5qZjZTcHY1czM3a25FOU4yS0tyVGwzYmd0RTY0N1hpeEZoaGptVHl4SEZUbDlhVFhrajAxVDgzUTVQenNqUUZ6dlU3WWN5TmN5S3lDWnJ6UW81ZHFYSVpuTS0yMHhiZERxUzBtc3g?oc=5",
       "source": "Cybersecurity Insiders",
       "date": "2026-12-14T11:41:43+00:00",
-      "summary": ""
-    },
-    {
-      "title": "\"Au lieu d’apporter une sécurité générique, j’absorbe des usages et j’en fais des règles Zero Trust.\"",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLVB1T1VfUzUzSjZXRkpLdTE3TWwwSU1PVFlGWjRsTXo4Z3BWUTMxTkhLRG1OTTJGVHRydFFIUDFjQTVJVE81WXFnLUV2eGlZMUNfVkFiVS04eHZjdTNicUNBRV9DaTRKT0VBcTdiX0VKaDU4enlqa09sbmpOckIxMHpMYTZxVlJVeDkxWHQ2eXFoU2duRjZjY3dJbFgtX2RqeE51dkpQSUZQNm5Kem94dS1QM0lPTXpP?oc=5",
-      "source": "Global Security Mag Online",
-      "date": "2026-12-14T02:12:58+00:00",
       "summary": ""
     }
   ]
