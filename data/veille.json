@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:40:19+00:00",
+  "updated": "2026-12-27T13:10:03+00:00",
   "items": [
     {
       "title": "How to add Zero Trust without re-platforming",
@@ -13,13 +13,6 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcE1QOGQzLW96UmxRVjlqVkhULUd2RlhaV05rWHpBbnl5bEVoTFp3ZkJNcGIwRHNYLTFWVVdDcEU4NEd2OXU3VlhkMjQ4VXBIdW5OUFhURjlZZGt5TFJxNEtVN19peHlYc3JHXzhUSUptaTRDUmwtSXlRdWwzQ0hYRXU4NUpLZGxYcGprOUR2dUQtYjRnUXQxNXZGVWttSnk3OV9oUXUtYw?oc=5",
       "source": "OrcaRouter",
       "date": "2026-12-24T17:46:20+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Enterprise Business VPN in 2027: 10 Ranked",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91NjNZMVNtRHBaZEJyRFJqTGUtbk5DcE85ZXppd2Z2QmVHUHRTWFNsTy14dTN3MGdmQ1RpcEJlNU1tVDlhNXFSaW9BcnlvT2t3eU0zcWo2b3p3cjJZUS04ZFNlNFNsYW5rYllB0gFwQVVfeXFMTzU5b3NuWllmZ2pJSEpiclhOall5RnlFaEZQblpDQmdVSlluQjN0Q3NWSnhCeVV2OTJ4cXRvZ0FEcXVEWE0xYU5hakg4dGd6S3d6YmpNYWdmTFAxX0tvY0tlWHJObnpNczU3NTUtMkFKRg?oc=5",
-      "source": "CyberSecurityNews",
-      "date": "2026-12-24T07:49:40+00:00",
       "summary": ""
     },
     {
@@ -104,6 +97,13 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHVBak5jUFI4U1Rtd280WHR6aFhuZ0NCN0dSamRlSkladVNwN0t5UXJXZTlOZTlDX2UwOXFFZTFFbVNRRWEyajJvRzRHNU5qZjZTcHY1czM3a25FOU4yS0tyVGwzYmd0RTY0N1hpeEZoaGptVHl4SEZUbDlhVFhrajAxVDgzUTVQenNqUUZ6dlU3WWN5TmN5S3lDWnJ6UW81ZHFYSVpuTS0yMHhiZERxUzBtc3g?oc=5",
       "source": "Cybersecurity Insiders",
       "date": "2026-12-14T11:41:43+00:00",
+      "summary": ""
+    },
+    {
+      "title": "\"Au lieu d’apporter une sécurité générique, j’absorbe des usages et j’en fais des règles Zero Trust.\"",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLVB1T1VfUzUzSjZXRkpLdTE3TWwwSU1PVFlGWjRsTXo4Z3BWUTMxTkhLRG1OTTJGVHRydFFIUDFjQTVJVE81WXFnLUV2eGlZMUNfVkFiVS04eHZjdTNicUNBRV9DaTRKT0VBcTdiX0VKaDU4enlqa09sbmpOckIxMHpMYTZxVlJVeDkxWHQ2eXFoU2duRjZjY3dJbFgtX2RqeE51dkpQSUZQNm5Kem94dS1QM0lPTXpP?oc=5",
+      "source": "Global Security Mag Online",
+      "date": "2026-12-14T02:12:58+00:00",
       "summary": ""
     }
   ]
