@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:48:08+00:00",
+  "updated": "2027-01-02T06:03:26+00:00",
   "items": [
     {
       "title": "IDC Spotlight: Secure the Browser Layer",
@@ -27,13 +27,6 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IOXphY0hYVFUyQ3cySkZERVpsSS1GaUV3ZlJjOFBObGhZSVpocWkxblJaSnNXa1dSbTl2eUVQdVFTblQ5TURSQ0VVN2UtRlRnSEFncnpRS1BtMVdIQmRoM0RLQmh2ZkxDdW5pYVBxUVJvdw?oc=5",
       "source": "Cisco Duo",
       "date": "2026-12-24T22:48:16+00:00",
-      "summary": ""
-    },
-    {
-      "title": "Zscaler Zero Trust Cloud : conformité des soins de santé prête pour l'audit",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcE1QOGQzLW96UmxRVjlqVkhULUd2RlhaV05rWHpBbnl5bEVoTFp3ZkJNcGIwRHNYLTFWVVdDcEU4NEd2OXU3VlhkMjQ4VXBIdW5OUFhURjlZZGt5TFJxNEtVN19peHlYc3JHXzhUSUptaTRDUmwtSXlRdWwzQ0hYRXU4NUpLZGxYcGprOUR2dUQtYjRnUXQxNXZGVWttSnk3OV9oUXUtYw?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-24T17:46:20+00:00",
       "summary": ""
     },
     {
@@ -104,6 +97,13 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHJYSTJVeWx2OHoxV3BTVU1NZDFvWndmOXR4N0NKZjQyazVJUmExVXNVbEhrekFXTHRqQ3NSLXBOUXRndzNPbWNMQmNDb2FZSEE5OE45bjJKeDRibFBsYl9hc2h1Z1VFaUNudEttWXNMUXdXRnZiZXN6R2h1alA2akhmYlNkN1ltQ0E?oc=5",
       "source": "Cisco Blogs",
       "date": "2026-12-14T08:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "title": "\"Au lieu d’apporter une sécurité générique, j’absorbe des usages et j’en fais des règles Zero Trust.\"",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLVB1T1VfUzUzSjZXRkpLdTE3TWwwSU1PVFlGWjRsTXo4Z3BWUTMxTkhLRG1OTTJGVHRydFFIUDFjQTVJVE81WXFnLUV2eGlZMUNfVkFiVS04eHZjdTNicUNBRV9DaTRKT0VBcTdiX0VKaDU4enlqa09sbmpOckIxMHpMYTZxVlJVeDkxWHQ2eXFoU2duRjZjY3dJbFgtX2RqeE51dkpQSUZQNm5Kem94dS1QM0lPTXpP?oc=5",
+      "source": "Global Security Mag Online",
+      "date": "2026-12-14T02:12:58+00:00",
       "summary": ""
     }
   ]
